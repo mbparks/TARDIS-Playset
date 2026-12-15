@@ -1,0 +1,538 @@
+{
+  "part_id": "TARDIS-55",
+  "revision": "A",
+  "units": "mm",
+  "geometry_status": "PASS",
+  "scope": "Nominal digital solids and meshes. See validation/ for individual comparisons. AABB filter plus solid intersection threshold 0.0001 mm3. Door at 5-degree and cam at 15-degree intervals.",
+  "checks": [
+    {
+      "name": "mesh_parts",
+      "status": "PASS",
+      "details": 35
+    },
+    {
+      "name": "docked_pair_count",
+      "status": "PASS",
+      "details": 1225
+    },
+    {
+      "name": "closed_back_tested",
+      "status": "PASS",
+      "details": true
+    },
+    {
+      "name": "reversed_dock_tested",
+      "status": "PASS",
+      "details": true
+    },
+    {
+      "name": "coupon_insertion_tested",
+      "status": "PASS",
+      "details": true
+    },
+    {
+      "name": "reimported_diameters_mm",
+      "status": "PASS",
+      "details": {
+        "13": [
+          3.5
+        ],
+        "14": [
+          3.5,
+          5.4267,
+          20.5333
+        ],
+        "15": [
+          3.5,
+          4.84
+        ],
+        "10": [
+          3.5
+        ],
+        "31": [
+          6.2,
+          32.2667
+        ],
+        "30": [
+          4.5467,
+          6.6
+        ],
+        "34": [
+          3.6,
+          5.4267,
+          33.2667,
+          52.8,
+          55.7333
+        ],
+        "35": [
+          27.5733,
+          32.2667
+        ],
+        "16": [
+          4.84,
+          5.6,
+          23.4667
+        ],
+        "17": [
+          5.6,
+          16.72,
+          18.48
+        ]
+      }
+    },
+    {
+      "name": "door_test_deg",
+      "status": "PASS",
+      "details": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90
+      ]
+    },
+    {
+      "name": "cam_test_deg",
+      "status": "PASS",
+      "details": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165,
+        180,
+        195,
+        210,
+        225,
+        240,
+        255,
+        270,
+        285,
+        300,
+        315,
+        330,
+        345
+      ]
+    },
+    {
+      "name": "lift_mm",
+      "status": "PASS",
+      "details": 17.599999999999998
+    },
+    {
+      "name": "Assembly_step_count",
+      "status": "PASS",
+      "details": 50
+    },
+    {
+      "name": "Police-box_step_count",
+      "status": "PASS",
+      "details": 16
+    },
+    {
+      "name": "Motor-option_step_count",
+      "status": "PASS",
+      "details": 18
+    }
+  ],
+  "unchecked": [
+    "Verify exact printer, nozzle, plate, process, filament, exclusions and sliced toolpaths.",
+    "Fit, wear, friction, adhesive retention, physical figure dimensions and drive torque require bench validation.",
+    "Verify each optional motor, shaft, bracket, cable route and driver board.",
+    "No continuous swept-volume proof or exhaustive local mesh deviation analysis. Wire dress, external controls, paint and actual clearances untested."
+  ],
+  "errors": [],
+  "files": [
+    {
+      "path": "cad/TARDIS-55A-Assembly.step",
+      "bytes": 8586499,
+      "sha256": "15c361a05c73c34ae4673279e7e8f86b3d6488eaee089f6ed5c5360c28394879"
+    },
+    {
+      "path": "cad/TARDIS-55A-Motor-option.step",
+      "bytes": 1827695,
+      "sha256": "ff5c3d5d2f3194816329b5083440438308a589d2d747a3dcbbb27893775d1789"
+    },
+    {
+      "path": "cad/TARDIS-55A-Police-box.step",
+      "bytes": 2319989,
+      "sha256": "971baf71d428957636584c8b6b465e7c974770015ae4d61f8e723aefec9673fb"
+    },
+    {
+      "path": "cad/parts/00-Test-block_rev-A_mm.step",
+      "bytes": 65409,
+      "sha256": "9759cfa1e95ce810f0ace8c51d2c31b45187b20ae68074104625c8b5e9b44e18"
+    },
+    {
+      "path": "cad/parts/01-Test-tabs_rev-A_mm.step",
+      "bytes": 44473,
+      "sha256": "034d6cee393292e891c1e2fe381eeb92148c2a266392b382842e4d05be830e62"
+    },
+    {
+      "path": "cad/parts/02-Test-rotor_rev-A_mm.step",
+      "bytes": 9643,
+      "sha256": "a1985d691bab93c175634ed361ed0eadffc00d242eaf488b6c87e3c8c8aff8d0"
+    },
+    {
+      "path": "cad/parts/10-Threshold_rev-A_mm.step",
+      "bytes": 188685,
+      "sha256": "14ac7109610e3063cce3550d847d77f5e4136e829c708cbdb3b99e1a7ea11ce2"
+    },
+    {
+      "path": "cad/parts/11-Side_rev-A_mm.step",
+      "bytes": 384569,
+      "sha256": "59b652353a34d53722c359303848a86b1878fd9edc35f2339f7192ef1d20d3a5"
+    },
+    {
+      "path": "cad/parts/12-Rear-panel_rev-A_mm.step",
+      "bytes": 382258,
+      "sha256": "2754c805eb4efa309f4e0508067a857dcf0f61750596d18708d9982d1264145c"
+    },
+    {
+      "path": "cad/parts/13-Phone-door_rev-A_mm.step",
+      "bytes": 220076,
+      "sha256": "29acb66f836e12909c1e6781c54e3b9e96245dc2e0cef41384e7b72e21bf8047"
+    },
+    {
+      "path": "cad/parts/14-Lock-door_rev-A_mm.step",
+      "bytes": 221069,
+      "sha256": "78be4c7391f61f8cc45448baffea66021a1a2e79c9b328f32fa547de281cf9b0"
+    },
+    {
+      "path": "cad/parts/15-Sign-beam_rev-A_mm.step",
+      "bytes": 209198,
+      "sha256": "ebd23f8d435c1453b028c7d22042cb55f13b69354bfcd08b604575756bb8a0e7"
+    },
+    {
+      "path": "cad/parts/16-Roof_rev-A_mm.step",
+      "bytes": 87878,
+      "sha256": "8d69d78bec7c636914ce51b1bf85f539745bf38d2d97b4f74acdd82818e28272"
+    },
+    {
+      "path": "cad/parts/17-Lantern_rev-A_mm.step",
+      "bytes": 33273,
+      "sha256": "dd8686dfce63048a9ffa577e064ae62fb7101e7c5f73b7bdb6c4a01807134889"
+    },
+    {
+      "path": "cad/parts/18-Finial_rev-A_mm.step",
+      "bytes": 9774,
+      "sha256": "8b0d4aa601eb803e05c173200c9f12a57c6f26fd76aea9dbc0ca28f0ecff66f7"
+    },
+    {
+      "path": "cad/parts/19-Roof-peg_rev-A_mm.step",
+      "bytes": 5801,
+      "sha256": "bd20a2a443a9defdb35ba4e5196b82a47e2538ac4c18b2e279c032d91bf7dbd8"
+    },
+    {
+      "path": "cad/parts/20-Front-left_rev-A_mm.step",
+      "bytes": 895431,
+      "sha256": "3cbf9e573546835d36fee1e310edd402bc91f556deba4455a2932ec4dd52d96b"
+    },
+    {
+      "path": "cad/parts/21-Front-right_rev-A_mm.step",
+      "bytes": 1159774,
+      "sha256": "85167ca1a22d2a5e114f94421185c7f9b6309c381535db79c9adf85ae1276708"
+    },
+    {
+      "path": "cad/parts/22-Rear-left_rev-A_mm.step",
+      "bytes": 487604,
+      "sha256": "d31e05a7f0c8c1ca6444c606fd097b706aa47e6c6cc18a61f6fada0539981d41"
+    },
+    {
+      "path": "cad/parts/23-Rear-right_rev-A_mm.step",
+      "bytes": 489904,
+      "sha256": "eb9d64ea884e62da8a86821dcd2949b469343b41397e81aa2049e4d6e9f5249f"
+    },
+    {
+      "path": "cad/parts/24-Bridge-key_rev-A_mm.step",
+      "bytes": 15965,
+      "sha256": "aeff45ab55179e10528c83daa8ed4481d9416723f69d903af143e649b03fa042"
+    },
+    {
+      "path": "cad/parts/25-Roundel-wall_rev-A_mm.step",
+      "bytes": 236292,
+      "sha256": "71167e7f704709b75c9c752290cab8e287741537e30e6126d5a953d3e8220f52"
+    },
+    {
+      "path": "cad/parts/26-Portal-trim_rev-A_mm.step",
+      "bytes": 60823,
+      "sha256": "d75013d091c689207f33f57c13f3faeb2f056b034f44fe3703d6f220c7800ea6"
+    },
+    {
+      "path": "cad/parts/30-Plinth_rev-A_mm.step",
+      "bytes": 193786,
+      "sha256": "4fa49ffd834bb95c6ff0222b305a8b3e612f73a9da06905b53779b0c3231fefc"
+    },
+    {
+      "path": "cad/parts/31-Eccentric_rev-A_mm.step",
+      "bytes": 9423,
+      "sha256": "79a00bbb84e90a67df7c9e10ac9e79f730352cf4d7632796215f94e4e292aaa9"
+    },
+    {
+      "path": "cad/parts/32-Handwheel_rev-A_mm.step",
+      "bytes": 36125,
+      "sha256": "92de64b2012a86f51ad79b21dfa9fe75bee42a6a74f549ed00fa0e9f73e7ba51"
+    },
+    {
+      "path": "cad/parts/33-Retainer_rev-A_mm.step",
+      "bytes": 9522,
+      "sha256": "5cfbf7d3bfdc676ce2fc7341c8cf106ad7debac6e1367a5b6f93068e1bdf8a53"
+    },
+    {
+      "path": "cad/parts/34-Console_rev-A_mm.step",
+      "bytes": 142788,
+      "sha256": "ce8f02da5a15f8b72c7d53a162dd98cbfdb3087e2e9a01f53460020e8c09b1a8"
+    },
+    {
+      "path": "cad/parts/35-Time-rotor_rev-A_mm.step",
+      "bytes": 9749,
+      "sha256": "31fab6cd30ed63fd2a5fb2191180e720a06133830bd67839c3a4596b256ca4b7"
+    },
+    {
+      "path": "cad/parts/36-Crown_rev-A_mm.step",
+      "bytes": 21816,
+      "sha256": "e64af0778c86fa8c01b359f2d08bd6699e50b6922de89a5e72710a201d4ccfd8"
+    },
+    {
+      "path": "cad/parts/40-Faders_rev-A_mm.step",
+      "bytes": 275116,
+      "sha256": "466c72c9900d84b1dce2db0f84d151249de064259ca6bd57b1878e6f2ded5f3e"
+    },
+    {
+      "path": "cad/parts/41-Scanner_rev-A_mm.step",
+      "bytes": 182822,
+      "sha256": "7fec7fda7624906ae9a2d0c0ba5ae3d02f2e83302c25d901e839de8822e45f95"
+    },
+    {
+      "path": "cad/parts/42-Dials_rev-A_mm.step",
+      "bytes": 158922,
+      "sha256": "2771b538c56bdeda3ba4de045d8cdc4c3fde37c647702201b5a50ffd36154261"
+    },
+    {
+      "path": "cad/parts/43-Lever_rev-A_mm.step",
+      "bytes": 158734,
+      "sha256": "0668277bed717780e151bd75549112ecf5c02b6ecd6cff89e544ef08dbc5e282"
+    },
+    {
+      "path": "cad/parts/44-Keyboard_rev-A_mm.step",
+      "bytes": 353560,
+      "sha256": "9f7c297495023bfc683d1cee12cc3cfcdbd0ba787ec9669836e25aa895462a4e"
+    },
+    {
+      "path": "cad/parts/45-Trimmers_rev-A_mm.step",
+      "bytes": 83296,
+      "sha256": "8426fd3ea53758616abfa757280ab0521f4a9b96571e0e0babeaa5b92969da1c"
+    },
+    {
+      "path": "cad/parts/50-Motor-bracket_rev-A_mm.step",
+      "bytes": 33624,
+      "sha256": "366b57105e65182a74d68726f391a63c9cdf8d828239673f12122d52d4994d2b"
+    },
+    {
+      "path": "cad/parts/51-Motor-coupler_rev-A_mm.step",
+      "bytes": 23550,
+      "sha256": "3c9a77edb8045d01f32901b476e475b1fb709745c3fd9540630c177975aff51b"
+    },
+    {
+      "path": "fabrication/STL/00-Test-block_rev-A_mm.stl",
+      "bytes": 108284,
+      "sha256": "86fee44dc041f2f1d1c8602193348baf0ab647288155ba937705b9bf8ee52a37"
+    },
+    {
+      "path": "fabrication/STL/01-Test-tabs_rev-A_mm.stl",
+      "bytes": 2284,
+      "sha256": "3f263a267e8401c51b9bea9e83a11fedbb922b77d3c8ecc5e0bc1f81adc0ccba"
+    },
+    {
+      "path": "fabrication/STL/02-Test-rotor_rev-A_mm.stl",
+      "bytes": 42084,
+      "sha256": "6c9691d33dc12a08d6bce5eda47b27d16a184a1ed3e3e4d34421b2ec3e4fa31a"
+    },
+    {
+      "path": "fabrication/STL/10-Threshold_rev-A_mm.stl",
+      "bytes": 51484,
+      "sha256": "a5593d3d082ce89a386bcbde04161dff585d406c090aede77340f735bcc7f575"
+    },
+    {
+      "path": "fabrication/STL/11-Side_rev-A_mm.stl",
+      "bytes": 22284,
+      "sha256": "1bb9d7a5c8a59eab1676176d9751d7063ac48df93cb84f038e63216737aa0aba"
+    },
+    {
+      "path": "fabrication/STL/12-Rear-panel_rev-A_mm.stl",
+      "bytes": 21484,
+      "sha256": "318adc2176029a7825f79dcda2cd4d4539673cf34d9c659f90331cebc0f45bea"
+    },
+    {
+      "path": "fabrication/STL/13-Phone-door_rev-A_mm.stl",
+      "bytes": 33484,
+      "sha256": "f6f1739fdf5558b6791d9fd9e0882d59eb601af7ff459539bc776b0d0eaf4adb"
+    },
+    {
+      "path": "fabrication/STL/14-Lock-door_rev-A_mm.stl",
+      "bytes": 74984,
+      "sha256": "ee4109734de7c884ce050ff9d4ff41af7b119e753378cd789b4ff55966c8bb1d"
+    },
+    {
+      "path": "fabrication/STL/15-Sign-beam_rev-A_mm.stl",
+      "bytes": 136084,
+      "sha256": "c636c861c6beb0cadae69ace2fa789c61e1c73337d6ec5614d00088dd15d90d5"
+    },
+    {
+      "path": "fabrication/STL/16-Roof_rev-A_mm.stl",
+      "bytes": 397284,
+      "sha256": "3a23ec59d0bdf83a671d46997ad53f1e70ee69bb3898cc2ce46c3032aed4c44e"
+    },
+    {
+      "path": "fabrication/STL/17-Lantern_rev-A_mm.stl",
+      "bytes": 167884,
+      "sha256": "b132f1070d1399cbf6b17abbf43236cc4e1d35e8b4610e6288cdbd4935366402"
+    },
+    {
+      "path": "fabrication/STL/18-Finial_rev-A_mm.stl",
+      "bytes": 57784,
+      "sha256": "a6cc7f782c101e6828d07c9236274d552ba3bebfb7603cdb04f04354b4b6b9e0"
+    },
+    {
+      "path": "fabrication/STL/19-Roof-peg_rev-A_mm.stl",
+      "bytes": 20884,
+      "sha256": "b039833bf4454b26d3ec0dea560be52404b8fd6a4c41384f02c657ecf8702875"
+    },
+    {
+      "path": "fabrication/STL/20-Front-left_rev-A_mm.stl",
+      "bytes": 187484,
+      "sha256": "c5d08eae53f9b86ff7b9a83bbf47751d91435c32c442d94b64cafa50f4f93bb5"
+    },
+    {
+      "path": "fabrication/STL/21-Front-right_rev-A_mm.stl",
+      "bytes": 196884,
+      "sha256": "c97dada5c55178ad1c5b27c76d81d630243d4df4f2be701580730d0f33bb99f5"
+    },
+    {
+      "path": "fabrication/STL/22-Rear-left_rev-A_mm.stl",
+      "bytes": 158084,
+      "sha256": "1ad9bdbc7c4f4679a7b0290cfa1bd639a978b76ad2729ea6135287a9c7d461a3"
+    },
+    {
+      "path": "fabrication/STL/23-Rear-right_rev-A_mm.stl",
+      "bytes": 172484,
+      "sha256": "c53aab971da6c280aa7d5634b7d54f209a29659dcba8318523f24b29b35b8627"
+    },
+    {
+      "path": "fabrication/STL/24-Bridge-key_rev-A_mm.stl",
+      "bytes": 684,
+      "sha256": "8b39edd9837eec56fa0117a7fb8f5238a621739bc14de0f4d145fff9b36f3f9b"
+    },
+    {
+      "path": "fabrication/STL/25-Roundel-wall_rev-A_mm.stl",
+      "bytes": 552284,
+      "sha256": "8595c4f07e8dc66b2432b0c27cf23fd55afa56b080a31841183a05f1c58c16bb"
+    },
+    {
+      "path": "fabrication/STL/26-Portal-trim_rev-A_mm.stl",
+      "bytes": 3084,
+      "sha256": "ece8bb78ad8cfb626406fa0dcaa0116b9d445550c384fd77c211e60c488ade78"
+    },
+    {
+      "path": "fabrication/STL/30-Plinth_rev-A_mm.stl",
+      "bytes": 135084,
+      "sha256": "647ddd07012d9aa2be23600da8b97985e2aecf905ad9ebcfc8d08fac7b060b90"
+    },
+    {
+      "path": "fabrication/STL/31-Eccentric_rev-A_mm.stl",
+      "bytes": 42084,
+      "sha256": "37667776633386e6af552c7cb73eee685a394e7bb0f4a62dca50bd9a9830e61d"
+    },
+    {
+      "path": "fabrication/STL/32-Handwheel_rev-A_mm.stl",
+      "bytes": 191084,
+      "sha256": "a8b5aef1df3bd9173b0b2efe79bdb60504167ac224e90f4c0a11e91127a0787c"
+    },
+    {
+      "path": "fabrication/STL/33-Retainer_rev-A_mm.stl",
+      "bytes": 42084,
+      "sha256": "27cf0b880fbb146f6d9f6c428a98c5a8429b18d10edf9f23f93023e72570e75e"
+    },
+    {
+      "path": "fabrication/STL/34-Console_rev-A_mm.stl",
+      "bytes": 188084,
+      "sha256": "9e00f4ccc397a2c246aff08005d02358d003181b79a0907eda201aa8fa183319"
+    },
+    {
+      "path": "fabrication/STL/35-Time-rotor_rev-A_mm.stl",
+      "bytes": 41884,
+      "sha256": "64cc7f5c75f69fac82dd3dd69de243dda439b86eeb700dd860e521754281a2fb"
+    },
+    {
+      "path": "fabrication/STL/36-Crown_rev-A_mm.stl",
+      "bytes": 104884,
+      "sha256": "4f7f16352002ead0f2a9b44d0c5fd02e03bfbbb445ded09b3943c210fdaad092"
+    },
+    {
+      "path": "fabrication/STL/40-Faders_rev-A_mm.stl",
+      "bytes": 180684,
+      "sha256": "ea41d84c2c82745453bfc884961da09c73d80d15b641ebcf31d9e8edbe81e582"
+    },
+    {
+      "path": "fabrication/STL/41-Scanner_rev-A_mm.stl",
+      "bytes": 9484,
+      "sha256": "e77934f743691b7992944c73c3aaf445809f64f8c188cd253c95cc267adff083"
+    },
+    {
+      "path": "fabrication/STL/42-Dials_rev-A_mm.stl",
+      "bytes": 195284,
+      "sha256": "38f6cea862e0be3c1cd1a46e80c1ad0aa489ab26cc141cb628fe4103b74cf986"
+    },
+    {
+      "path": "fabrication/STL/43-Lever_rev-A_mm.stl",
+      "bytes": 49884,
+      "sha256": "e0619fcc982a4f7317f824399f2d10b50273a7f817d9af5d76980de55b7704c2"
+    },
+    {
+      "path": "fabrication/STL/44-Keyboard_rev-A_mm.stl",
+      "bytes": 18284,
+      "sha256": "27aaef1b2b71a4bfc1d487e813812840001f8e88df7ee8b4520922d60d7f1b6b"
+    },
+    {
+      "path": "fabrication/STL/45-Trimmers_rev-A_mm.stl",
+      "bytes": 336684,
+      "sha256": "b60008c38b536400dd0fb9448979c40aeccb294d44f4bea241151488baca0abf"
+    },
+    {
+      "path": "fabrication/STL/50-Motor-bracket_rev-A_mm.stl",
+      "bytes": 64684,
+      "sha256": "9163552092ceaeb48703bfe46735a5abb0eaa65960f3e773446269e2e15e91a6"
+    },
+    {
+      "path": "fabrication/STL/51-Motor-coupler_rev-A_mm.stl",
+      "bytes": 51684,
+      "sha256": "daa99f950eff72e185cec49d4f57a438224b8d62da5346ea89779c19b58ba23e"
+    },
+    {
+      "path": "fabrication/TARDIS-55A-Fit-Kit.3mf",
+      "bytes": 41221,
+      "sha256": "422fcab00e629b0dc2018faeb8886be6eb7c30b993af6921937436167e2a8515"
+    }
+  ]
+}

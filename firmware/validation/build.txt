@@ -1,0 +1,9 @@
+arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:50Z
+ID                  Installed Latest Name
+arduino:renesas_uno 1.6.0     1.6.0  Arduino UNO R4 Boards
+
+arduino-cli compile --jobs 3 --fqbn arduino:renesas_uno:minima --output-dir ../../fwcompiled FlightLights
+Sketch uses 42248 bytes (16%) of program storage space. Maximum is 262144 bytes.
+Global variables use 3964 bytes (12%) of dynamic memory, leaving 28804 bytes for local variables. Maximum is 32768 bytes.
+a20b984c7238cb74937e284ed10aa749f70f9348bdb21b4e1cbf84d7ee695ef1  FlightLights/FlightLights.ino
+c6cad4478f8c3151f6bb4618961e8243f48f53a94f1e80c632b1938fc7546ec3  validation/FlightLights.ino.bin

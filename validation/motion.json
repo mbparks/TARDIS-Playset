@@ -1,0 +1,133 @@
+{
+  "mesh_parts": 35,
+  "max_print_mm": [
+    234.6667,
+    208.2667,
+    114.4
+  ],
+  "docked_bodies": 50,
+  "docked_pair_count": 1225,
+  "closed_back_tested": true,
+  "reversed_dock_tested": true,
+  "coupon_insertion_tested": true,
+  "reimported_diameters_mm": {
+    "13": [
+      3.5
+    ],
+    "14": [
+      3.5,
+      5.4267,
+      20.5333
+    ],
+    "15": [
+      3.5,
+      4.84
+    ],
+    "10": [
+      3.5
+    ],
+    "31": [
+      6.2,
+      32.2667
+    ],
+    "30": [
+      4.5467,
+      6.6
+    ],
+    "34": [
+      3.6,
+      5.4267,
+      33.2667,
+      52.8,
+      55.7333
+    ],
+    "35": [
+      27.5733,
+      32.2667
+    ],
+    "16": [
+      4.84,
+      5.6,
+      23.4667
+    ],
+    "17": [
+      5.6,
+      16.72,
+      18.48
+    ]
+  },
+  "door_test_deg": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90
+  ],
+  "open_width_mm": 72.45333,
+  "headroom_mm": 173.06667,
+  "cam_test_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    285,
+    300,
+    315,
+    330,
+    345
+  ],
+  "lift_mm": 17.599999999999998,
+  "cam_floor_min_mm": 1.4666666666666666,
+  "cam_to_guide_min_mm": 7.333333333333333,
+  "contact_on_foot_min_mm": 5.133333333333333,
+  "guide_diametral_gap_mm": 1.0000000000000022,
+  "motor_option": "can, boss, flats, coupling, front retainer and bracket",
+  "intersections_over_0.0001_mm3": [],
+  "Assembly_step_count": 50,
+  "Assembly_mm": [
+    469.3333,
+    463.4667,
+    249.7733
+  ],
+  "Police-box_step_count": 16,
+  "Police-box_mm": [
+    123.2,
+    123.2,
+    249.7733
+  ],
+  "Motor-option_step_count": 18,
+  "Motor-option_mm": [
+    164.2667,
+    158.1296,
+    184.2133
+  ]
+}

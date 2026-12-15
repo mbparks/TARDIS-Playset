@@ -1,0 +1,29 @@
+{
+  "revision": "A",
+  "figure_inches": 5.5,
+  "deck_width": 320,
+  "deck_depth": 232,
+  "deck_thickness": 8,
+  "box_width": 84,
+  "door_post_height": 118,
+  "hinge_spacing": 58.2,
+  "dock_x": -94,
+  "console_xy": [
+    34,
+    -10
+  ],
+  "cam_eccentricity": 6,
+  "cam_radius": 11,
+  "axle_height": 20,
+  "rotor_diameter": 22,
+  "reference_inches": 3.75,
+  "hinge_diameter_mm": 3.5,
+  "bearing_diameter_mm": 6.6,
+  "cam_bore_mm": 6.2,
+  "shaft_diameter_mm": 6,
+  "tongue_gap_mm_per_side": 0.35,
+  "guide_clearance_diameter_mm": 1.0,
+  "lantern_bore_mm": 5.6,
+  "console_LED_bore_mm": 3.6,
+  "units_note": "Scene dimensions use the reference grid. Multiply by figure_inches/reference_inches. Keys including mm are finished hardware values."
+}

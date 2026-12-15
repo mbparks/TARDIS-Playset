@@ -1,0 +1,11 @@
+Device,Signal,Board,RA4M1,Logic or supply,Connection
+Flight button,active low,D2,P105,5 V internal pull-up,Normally open momentary to GND
+ULN2003 board,IN1,D4,P103,5 V active high,Driver only
+ULN2003 board,IN2,D5,P102,5 V active high,Driver only
+ULN2003 board,IN3,D6,P106,5 V active high,Driver only
+ULN2003 board,IN4,D7,P107,5 V active high,Driver only
+Roof LED 5 mm white,anode,D9,P303,5 V PWM,1k series resistor then LED anode and cathode to board GND
+Rotor LED 3 mm cyan,anode,D10,P112,5 V PWM,Separate 1k series resistor then LED anode and cathode to board GND
+ULN2003 board,V+,none,none,external regulated 5 V 1 A,Keep separate from UNO 5 V pin and USB rail
+ULN2003 board,GND,GND,none,common reference,Connect external negative and UNO ground together
+28BYJ-48 5V,5-wire plug,none,none,driver output,Use matching keyed driver socket and confirm phase order

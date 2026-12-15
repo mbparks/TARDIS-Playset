@@ -1,0 +1,70 @@
+{
+  "part_id": "TARDIS-55",
+  "revision": "A",
+  "units": "mm",
+  "target": "bambulab",
+  "process": "3d_printing",
+  "supplier": "In-house",
+  "material": "PLA with optional translucent PLA for the lantern and rotor",
+  "status": "concept",
+  "primary_upload": "fabrication/TARDIS-55A-Fit-Kit.3mf",
+  "primary_artifact_kind": "model_3mf",
+  "parameters_file": "source/parameters.json",
+  "model_source": "source/model.py",
+  "drawing_file": "drawings/TARDIS-55A-Workshop-Guide.pdf",
+  "machine_setup_file": "setup/machine_setup.json",
+  "geometry_report": "validation.json",
+  "checks": {
+    "requirements": {
+      "status": "pass",
+      "evidence": "5.5 inch target, 139.7 mm height, through path tested at 70 mm width. Digital criteria only."
+    },
+    "geometry": {
+      "status": "pass",
+      "evidence": "35 single-solid parts, 3 reopened assemblies, tested nominal motion and two dock orientations. See validation/motion.json."
+    },
+    "export_consistency": {
+      "status": "pass",
+      "evidence": "Each STEP and binary STL reopened. Per-part volumes and dimensions compared. Mesh edges, orientation, connectivity and physical-interface diameters checked. 3MF re-parsed against the 3 meshes."
+    },
+    "manufacturability": {
+      "status": "not_checked",
+      "evidence": "Nominal H2S envelope and orientation screened. Local process, support settings, slicing and coupons unverified."
+    },
+    "drawing": {
+      "status": "pass",
+      "evidence": "Rendered all ten guide pages and two graphic sheets and reviewed callouts, scale bars and placement."
+    },
+    "units_revision": {
+      "status": "pass",
+      "evidence": "Revision A, print dimensions in mm. STL unit convention explicit. 3MF units verified."
+    },
+    "machine_setup": {
+      "status": "not_checked",
+      "evidence": "No physical profiles or layer preview. Setup sheet describes checks to perform."
+    }
+  },
+  "critical_unknowns": [
+    "Verify exact printer, nozzle, plate, process, filament, exclusions and sliced toolpaths.",
+    "Fit, wear, friction, adhesive retention, physical figure dimensions and drive torque require bench validation.",
+    "Verify each optional motor, shaft, bracket, cable route and driver board."
+  ],
+  "assumptions": [
+    "Design for upright 5.5-inch figures, nominal 139.7 mm. No specific figure measured.",
+    "Mix of police-box and roundel motifs with an original freestanding console.",
+    "H2S envelope used for planning with a nominal 0.4 mm nozzle. No physical setup confirmed.",
+    "Indoor tabletop fan model with supervised operation."
+  ],
+  "vendor_sources": [
+    {
+      "url": "https://store.bblcdn.com/s7/default/3f91ec86de1a4ce28fe8fb660b95cd3e/h2s.pdf",
+      "checked_date": "2026-12-14",
+      "evidence": "H2S nominal FDM volume 340 x 320 x 340 mm, 0.4 mm included nozzle, PLA supported. See pages 1 and 2."
+    },
+    {
+      "url": "https://github.com/bambulab/BambuStudio/blob/master/src/slic3r/GUI/GUI_App.cpp",
+      "checked_date": "2026-12-14",
+      "evidence": "Importer recognizes 3MF, STL and STEP formats."
+    }
+  ]
+}

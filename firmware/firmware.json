@@ -1,0 +1,18 @@
+{
+ "schema_version":1,"project":{"name":"FlightLights","revision":"A"},
+ "target":{"board":"Arduino UNO R4 Minima","mcu":"Renesas RA4M1","board_id":"arduino:renesas_uno:minima","language":"arduino","framework":"Arduino","versions":{"board_core":"1.6.0","arduino_cli":"1.6.0","compiler":"arm-none-eabi-gcc 7-2017q4"}},
+ "entrypoint":"FlightLights/FlightLights.ino","native_config":[],
+ "required_files":["README.md","wiring.csv","VALIDATION.md","DEPENDENCIES.md","test/flight.cpp","test/Arduino.h","Arduino-core-license.txt"],
+ "scope":{"omissions":[{"item":"native_config","reason":"Arduino FQBN and version are specified in the documented CLI build."}]},
+ "dependencies":[{"name":"arduino:renesas_uno","version":"1.6.0","source":"https://github.com/arduino/ArduinoCore-renesas","license":"MIT at core project root, component terms apply","delivery":"managed","paths":[],"license_files":[]}],
+ "requirements":["Debounce a single trigger and pulse the two LEDs","Run a bounded optional stepper sequence and release all outputs on cancel or completion"],
+ "assumptions":["5 V stepper with ULN2003 board","External regulated motor supply, USB board power, common ground"],
+ "unresolved":["Check module and shaft variation, phase sequence and loaded torque on physical build."],
+ "validation":{
+  "source_review":{"status":"pass","summary":"Pin assignment and startup, cancel, timeout and idle review.","evidence":["VALIDATION.md","wiring.csv"]},
+  "syntax":{"status":"pass","summary":"Compiled with installed UNO R4 core.","evidence":["validation/build.txt"]},
+  "target_build":{"status":"pass","summary":"Sketch linked for UNO R4 Minima.","command":"arduino-cli compile --jobs 3 --fqbn arduino:renesas_uno:minima --output-dir ../../fwcompiled FlightLights","evidence":["validation/build.txt"],"artifacts":["validation/FlightLights.ino.bin"]},
+  "simulation":{"status":"pass","summary":"Simulated clock and GPIO host tests only.","evidence":["validation/host.txt","test/flight.cpp"]},
+  "hardware":{"status":"not_run","summary":"No physical board or actuator tested.","evidence":[]}
+ }
+}

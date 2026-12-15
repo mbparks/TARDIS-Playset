@@ -1,0 +1,203 @@
+{
+  "id": "50",
+  "name": "Motor-bracket",
+  "color": "bronze",
+  "placements": [],
+  "rx": 0,
+  "group": "Motor",
+  "quantity": 1,
+  "print_mm": [
+    49.0,
+    28.0,
+    44.3333
+  ],
+  "local_box_mm": [
+    -24.5,
+    59.0,
+    0.0,
+    24.5,
+    87.0,
+    44.33333
+  ],
+  "print_to_local": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      73.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "volume": 11254.6981,
+  "step": "cad/parts/50-Motor-bracket_rev-A_mm.step",
+  "stl": "fabrication/STL/50-Motor-bracket_rev-A_mm.stl",
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 11254.698129316948,
+        "bounding_box_mm": {
+          "min": [
+            -24.5,
+            -14.000000000000004,
+            0.0
+          ],
+          "max": [
+            24.5,
+            14.00000000000001,
+            44.33333333333333
+          ],
+          "size": [
+            49.0,
+            28.000000000000014,
+            44.33333333333333
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 11254.698129316826,
+          "bounding_box_mm": {
+            "min": [
+              -24.5,
+              -14.0,
+              0.0
+            ],
+            "max": [
+              24.5,
+              14.0,
+              44.333333333333
+            ],
+            "size": [
+              49.0,
+              28.0,
+              44.333333333333
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 1.2187229003757238e-10,
+          "maximum_bound_error_mm": 3.268496584496461e-13,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.018,
+          "angular_deflection_rad": 0.12,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 1302,
+          "assembled_vertex_count": 642,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 642,
+          "triangles": 1292,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 11255.026441765176,
+          "bounding_box_mm": {
+            "min": [
+              -24.5,
+              -13.999999999999993,
+              0.0
+            ],
+            "max": [
+              24.5,
+              14.0,
+              44.33333333333333
+            ],
+            "size": [
+              49.0,
+              27.999999999999993,
+              44.33333333333333
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 2.917114652524757e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 642,
+        "triangles": 1292,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 11255.026238039194,
+        "bounding_box_mm": {
+          "min": [
+            -24.5,
+            -14.0,
+            0.0
+          ],
+          "max": [
+            24.5,
+            14.0,
+            44.33333206176758
+          ],
+          "size": [
+            49.0,
+            28.0,
+            44.33333206176758
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  }
+}

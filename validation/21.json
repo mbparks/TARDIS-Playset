@@ -1,0 +1,211 @@
+{
+  "id": "21",
+  "name": "Front-right",
+  "color": "floor",
+  "placements": [
+    [
+      0,
+      0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "rx": 0,
+  "group": "Room",
+  "quantity": 1,
+  "print_mm": [
+    234.6667,
+    170.1333,
+    11.7333
+  ],
+  "local_box_mm": [
+    -0.0,
+    -170.13333,
+    0.0,
+    234.66667,
+    0.0,
+    11.73333
+  ],
+  "print_to_local": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      117.333333333
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -85.066666667
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "volume": 458753.7068,
+  "step": "cad/parts/21-Front-right_rev-A_mm.step",
+  "stl": "fabrication/STL/21-Front-right_rev-A_mm.stl",
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 458753.7067676244,
+        "bounding_box_mm": {
+          "min": [
+            -117.33333333333337,
+            -85.0666666666667,
+            0.0
+          ],
+          "max": [
+            117.33333333333336,
+            85.06666666666669,
+            11.733333333333333
+          ],
+          "size": [
+            234.66666666666674,
+            170.13333333333338,
+            11.733333333333333
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 458753.7067675244,
+          "bounding_box_mm": {
+            "min": [
+              -117.33333333331122,
+              -85.06666666666726,
+              0.0
+            ],
+            "max": [
+              117.33333333333972,
+              85.06666666669605,
+              11.733333333333
+            ],
+            "size": [
+              234.66666666665094,
+              170.1333333333633,
+              11.733333333333
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 1.00000761449337e-07,
+          "maximum_bound_error_mm": 2.935962584160734e-11,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.018,
+          "angular_deflection_rad": 0.12,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 4490,
+          "assembled_vertex_count": 1970,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 1970,
+          "triangles": 3936,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 458753.56293399393,
+          "bounding_box_mm": {
+            "min": [
+              -117.33333333333341,
+              -85.06666666666669,
+              0.0
+            ],
+            "max": [
+              117.33333333333334,
+              85.06666666666669,
+              11.733333333333333
+            ],
+            "size": [
+              234.66666666666674,
+              170.13333333333338,
+              11.733333333333333
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 3.1353126604449905e-07
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 1970,
+        "triangles": 3936,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 458753.57441374415,
+        "bounding_box_mm": {
+          "min": [
+            -117.33333587646484,
+            -85.06666564941406,
+            0.0
+          ],
+          "max": [
+            117.33333587646484,
+            85.06666564941406,
+            11.733333587646484
+          ],
+          "size": [
+            234.6666717529297,
+            170.13333129882812,
+            11.733333587646484
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  }
+}

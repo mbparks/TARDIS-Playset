@@ -1,0 +1,853 @@
+{
+  "archive_is_supplier_upload": false,
+  "assumptions": [
+    "Design for upright 5.5-inch figures, nominal 139.7 mm. No specific figure measured.",
+    "Mix of police-box and roundel motifs with an original freestanding console.",
+    "H2S envelope used for planning with a nominal 0.4 mm nozzle. No physical setup confirmed.",
+    "Indoor tabletop fan model with supervised operation."
+  ],
+  "checks": {
+    "drawing": {
+      "evidence": "Rendered all ten guide pages and two graphic sheets and reviewed callouts, scale bars and placement.",
+      "status": "pass"
+    },
+    "export_consistency": {
+      "evidence": "Each STEP and binary STL reopened. Per-part volumes and dimensions compared. Mesh edges, orientation, connectivity and physical-interface diameters checked. 3MF re-parsed against the 3 meshes.",
+      "status": "pass"
+    },
+    "geometry": {
+      "evidence": "35 single-solid parts, 3 reopened assemblies, tested nominal motion and two dock orientations. See validation/motion.json.",
+      "status": "pass"
+    },
+    "machine_setup": {
+      "evidence": "No physical profiles or layer preview. Setup sheet describes checks to perform.",
+      "status": "not_checked"
+    },
+    "manufacturability": {
+      "evidence": "Nominal H2S envelope and orientation screened. Local process, support settings, slicing and coupons unverified.",
+      "status": "not_checked"
+    },
+    "requirements": {
+      "evidence": "5.5 inch target, 139.7 mm height, through path tested at 70 mm width. Digital criteria only.",
+      "status": "pass"
+    },
+    "units_revision": {
+      "evidence": "Revision A, print dimensions in mm. STL unit convention explicit. 3MF units verified.",
+      "status": "pass"
+    }
+  },
+  "critical_unknowns": [
+    "Verify exact printer, nozzle, plate, process, filament, exclusions and sliced toolpaths.",
+    "Fit, wear, friction, adhesive retention, physical figure dimensions and drive torque require bench validation.",
+    "Verify each optional motor, shaft, bracket, cable route and driver board."
+  ],
+  "drawing_file": "drawings/TARDIS-55A-Workshop-Guide.pdf",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "6cf289aaa7a2749fdf1519b47226692d1b909230c79c12ba8b0eb649f01030de",
+      "size_bytes": 3477
+    },
+    {
+      "path": "cad/TARDIS-55A-Assembly.step",
+      "sha256": "15c361a05c73c34ae4673279e7e8f86b3d6488eaee089f6ed5c5360c28394879",
+      "size_bytes": 8586499
+    },
+    {
+      "path": "cad/TARDIS-55A-Motor-option.step",
+      "sha256": "ff5c3d5d2f3194816329b5083440438308a589d2d747a3dcbbb27893775d1789",
+      "size_bytes": 1827695
+    },
+    {
+      "path": "cad/TARDIS-55A-Police-box.step",
+      "sha256": "971baf71d428957636584c8b6b465e7c974770015ae4d61f8e723aefec9673fb",
+      "size_bytes": 2319989
+    },
+    {
+      "path": "cad/parts/00-Test-block_rev-A_mm.step",
+      "sha256": "9759cfa1e95ce810f0ace8c51d2c31b45187b20ae68074104625c8b5e9b44e18",
+      "size_bytes": 65409
+    },
+    {
+      "path": "cad/parts/01-Test-tabs_rev-A_mm.step",
+      "sha256": "034d6cee393292e891c1e2fe381eeb92148c2a266392b382842e4d05be830e62",
+      "size_bytes": 44473
+    },
+    {
+      "path": "cad/parts/02-Test-rotor_rev-A_mm.step",
+      "sha256": "a1985d691bab93c175634ed361ed0eadffc00d242eaf488b6c87e3c8c8aff8d0",
+      "size_bytes": 9643
+    },
+    {
+      "path": "cad/parts/10-Threshold_rev-A_mm.step",
+      "sha256": "14ac7109610e3063cce3550d847d77f5e4136e829c708cbdb3b99e1a7ea11ce2",
+      "size_bytes": 188685
+    },
+    {
+      "path": "cad/parts/11-Side_rev-A_mm.step",
+      "sha256": "59b652353a34d53722c359303848a86b1878fd9edc35f2339f7192ef1d20d3a5",
+      "size_bytes": 384569
+    },
+    {
+      "path": "cad/parts/12-Rear-panel_rev-A_mm.step",
+      "sha256": "2754c805eb4efa309f4e0508067a857dcf0f61750596d18708d9982d1264145c",
+      "size_bytes": 382258
+    },
+    {
+      "path": "cad/parts/13-Phone-door_rev-A_mm.step",
+      "sha256": "29acb66f836e12909c1e6781c54e3b9e96245dc2e0cef41384e7b72e21bf8047",
+      "size_bytes": 220076
+    },
+    {
+      "path": "cad/parts/14-Lock-door_rev-A_mm.step",
+      "sha256": "78be4c7391f61f8cc45448baffea66021a1a2e79c9b328f32fa547de281cf9b0",
+      "size_bytes": 221069
+    },
+    {
+      "path": "cad/parts/15-Sign-beam_rev-A_mm.step",
+      "sha256": "ebd23f8d435c1453b028c7d22042cb55f13b69354bfcd08b604575756bb8a0e7",
+      "size_bytes": 209198
+    },
+    {
+      "path": "cad/parts/16-Roof_rev-A_mm.step",
+      "sha256": "8d69d78bec7c636914ce51b1bf85f539745bf38d2d97b4f74acdd82818e28272",
+      "size_bytes": 87878
+    },
+    {
+      "path": "cad/parts/17-Lantern_rev-A_mm.step",
+      "sha256": "dd8686dfce63048a9ffa577e064ae62fb7101e7c5f73b7bdb6c4a01807134889",
+      "size_bytes": 33273
+    },
+    {
+      "path": "cad/parts/18-Finial_rev-A_mm.step",
+      "sha256": "8b0d4aa601eb803e05c173200c9f12a57c6f26fd76aea9dbc0ca28f0ecff66f7",
+      "size_bytes": 9774
+    },
+    {
+      "path": "cad/parts/19-Roof-peg_rev-A_mm.step",
+      "sha256": "bd20a2a443a9defdb35ba4e5196b82a47e2538ac4c18b2e279c032d91bf7dbd8",
+      "size_bytes": 5801
+    },
+    {
+      "path": "cad/parts/20-Front-left_rev-A_mm.step",
+      "sha256": "3cbf9e573546835d36fee1e310edd402bc91f556deba4455a2932ec4dd52d96b",
+      "size_bytes": 895431
+    },
+    {
+      "path": "cad/parts/21-Front-right_rev-A_mm.step",
+      "sha256": "85167ca1a22d2a5e114f94421185c7f9b6309c381535db79c9adf85ae1276708",
+      "size_bytes": 1159774
+    },
+    {
+      "path": "cad/parts/22-Rear-left_rev-A_mm.step",
+      "sha256": "d31e05a7f0c8c1ca6444c606fd097b706aa47e6c6cc18a61f6fada0539981d41",
+      "size_bytes": 487604
+    },
+    {
+      "path": "cad/parts/23-Rear-right_rev-A_mm.step",
+      "sha256": "eb9d64ea884e62da8a86821dcd2949b469343b41397e81aa2049e4d6e9f5249f",
+      "size_bytes": 489904
+    },
+    {
+      "path": "cad/parts/24-Bridge-key_rev-A_mm.step",
+      "sha256": "aeff45ab55179e10528c83daa8ed4481d9416723f69d903af143e649b03fa042",
+      "size_bytes": 15965
+    },
+    {
+      "path": "cad/parts/25-Roundel-wall_rev-A_mm.step",
+      "sha256": "71167e7f704709b75c9c752290cab8e287741537e30e6126d5a953d3e8220f52",
+      "size_bytes": 236292
+    },
+    {
+      "path": "cad/parts/26-Portal-trim_rev-A_mm.step",
+      "sha256": "d75013d091c689207f33f57c13f3faeb2f056b034f44fe3703d6f220c7800ea6",
+      "size_bytes": 60823
+    },
+    {
+      "path": "cad/parts/30-Plinth_rev-A_mm.step",
+      "sha256": "4fa49ffd834bb95c6ff0222b305a8b3e612f73a9da06905b53779b0c3231fefc",
+      "size_bytes": 193786
+    },
+    {
+      "path": "cad/parts/31-Eccentric_rev-A_mm.step",
+      "sha256": "79a00bbb84e90a67df7c9e10ac9e79f730352cf4d7632796215f94e4e292aaa9",
+      "size_bytes": 9423
+    },
+    {
+      "path": "cad/parts/32-Handwheel_rev-A_mm.step",
+      "sha256": "92de64b2012a86f51ad79b21dfa9fe75bee42a6a74f549ed00fa0e9f73e7ba51",
+      "size_bytes": 36125
+    },
+    {
+      "path": "cad/parts/33-Retainer_rev-A_mm.step",
+      "sha256": "5cfbf7d3bfdc676ce2fc7341c8cf106ad7debac6e1367a5b6f93068e1bdf8a53",
+      "size_bytes": 9522
+    },
+    {
+      "path": "cad/parts/34-Console_rev-A_mm.step",
+      "sha256": "ce8f02da5a15f8b72c7d53a162dd98cbfdb3087e2e9a01f53460020e8c09b1a8",
+      "size_bytes": 142788
+    },
+    {
+      "path": "cad/parts/35-Time-rotor_rev-A_mm.step",
+      "sha256": "31fab6cd30ed63fd2a5fb2191180e720a06133830bd67839c3a4596b256ca4b7",
+      "size_bytes": 9749
+    },
+    {
+      "path": "cad/parts/36-Crown_rev-A_mm.step",
+      "sha256": "e64af0778c86fa8c01b359f2d08bd6699e50b6922de89a5e72710a201d4ccfd8",
+      "size_bytes": 21816
+    },
+    {
+      "path": "cad/parts/40-Faders_rev-A_mm.step",
+      "sha256": "466c72c9900d84b1dce2db0f84d151249de064259ca6bd57b1878e6f2ded5f3e",
+      "size_bytes": 275116
+    },
+    {
+      "path": "cad/parts/41-Scanner_rev-A_mm.step",
+      "sha256": "7fec7fda7624906ae9a2d0c0ba5ae3d02f2e83302c25d901e839de8822e45f95",
+      "size_bytes": 182822
+    },
+    {
+      "path": "cad/parts/42-Dials_rev-A_mm.step",
+      "sha256": "2771b538c56bdeda3ba4de045d8cdc4c3fde37c647702201b5a50ffd36154261",
+      "size_bytes": 158922
+    },
+    {
+      "path": "cad/parts/43-Lever_rev-A_mm.step",
+      "sha256": "0668277bed717780e151bd75549112ecf5c02b6ecd6cff89e544ef08dbc5e282",
+      "size_bytes": 158734
+    },
+    {
+      "path": "cad/parts/44-Keyboard_rev-A_mm.step",
+      "sha256": "9f7c297495023bfc683d1cee12cc3cfcdbd0ba787ec9669836e25aa895462a4e",
+      "size_bytes": 353560
+    },
+    {
+      "path": "cad/parts/45-Trimmers_rev-A_mm.step",
+      "sha256": "8426fd3ea53758616abfa757280ab0521f4a9b96571e0e0babeaa5b92969da1c",
+      "size_bytes": 83296
+    },
+    {
+      "path": "cad/parts/50-Motor-bracket_rev-A_mm.step",
+      "sha256": "366b57105e65182a74d68726f391a63c9cdf8d828239673f12122d52d4994d2b",
+      "size_bytes": 33624
+    },
+    {
+      "path": "cad/parts/51-Motor-coupler_rev-A_mm.step",
+      "sha256": "3c9a77edb8045d01f32901b476e475b1fb709745c3fd9540630c177975aff51b",
+      "size_bytes": 23550
+    },
+    {
+      "path": "drawings/TARDIS-55A-Decals.pdf",
+      "sha256": "57515b4e62c6178020d128230fa62f9ed68c8b3fe62c5757ec6027050f9a5ca5",
+      "size_bytes": 56050
+    },
+    {
+      "path": "drawings/TARDIS-55A-Workshop-Guide.pdf",
+      "sha256": "3eded08d6cf9b24157021c0347a2033d400c715e97e5261182164c081ff1a43f",
+      "size_bytes": 15854158
+    },
+    {
+      "path": "fabrication/STL/00-Test-block_rev-A_mm.stl",
+      "sha256": "86fee44dc041f2f1d1c8602193348baf0ab647288155ba937705b9bf8ee52a37",
+      "size_bytes": 108284
+    },
+    {
+      "path": "fabrication/STL/01-Test-tabs_rev-A_mm.stl",
+      "sha256": "3f263a267e8401c51b9bea9e83a11fedbb922b77d3c8ecc5e0bc1f81adc0ccba",
+      "size_bytes": 2284
+    },
+    {
+      "path": "fabrication/STL/02-Test-rotor_rev-A_mm.stl",
+      "sha256": "6c9691d33dc12a08d6bce5eda47b27d16a184a1ed3e3e4d34421b2ec3e4fa31a",
+      "size_bytes": 42084
+    },
+    {
+      "path": "fabrication/STL/10-Threshold_rev-A_mm.stl",
+      "sha256": "a5593d3d082ce89a386bcbde04161dff585d406c090aede77340f735bcc7f575",
+      "size_bytes": 51484
+    },
+    {
+      "path": "fabrication/STL/11-Side_rev-A_mm.stl",
+      "sha256": "1bb9d7a5c8a59eab1676176d9751d7063ac48df93cb84f038e63216737aa0aba",
+      "size_bytes": 22284
+    },
+    {
+      "path": "fabrication/STL/12-Rear-panel_rev-A_mm.stl",
+      "sha256": "318adc2176029a7825f79dcda2cd4d4539673cf34d9c659f90331cebc0f45bea",
+      "size_bytes": 21484
+    },
+    {
+      "path": "fabrication/STL/13-Phone-door_rev-A_mm.stl",
+      "sha256": "f6f1739fdf5558b6791d9fd9e0882d59eb601af7ff459539bc776b0d0eaf4adb",
+      "size_bytes": 33484
+    },
+    {
+      "path": "fabrication/STL/14-Lock-door_rev-A_mm.stl",
+      "sha256": "ee4109734de7c884ce050ff9d4ff41af7b119e753378cd789b4ff55966c8bb1d",
+      "size_bytes": 74984
+    },
+    {
+      "path": "fabrication/STL/15-Sign-beam_rev-A_mm.stl",
+      "sha256": "c636c861c6beb0cadae69ace2fa789c61e1c73337d6ec5614d00088dd15d90d5",
+      "size_bytes": 136084
+    },
+    {
+      "path": "fabrication/STL/16-Roof_rev-A_mm.stl",
+      "sha256": "3a23ec59d0bdf83a671d46997ad53f1e70ee69bb3898cc2ce46c3032aed4c44e",
+      "size_bytes": 397284
+    },
+    {
+      "path": "fabrication/STL/17-Lantern_rev-A_mm.stl",
+      "sha256": "b132f1070d1399cbf6b17abbf43236cc4e1d35e8b4610e6288cdbd4935366402",
+      "size_bytes": 167884
+    },
+    {
+      "path": "fabrication/STL/18-Finial_rev-A_mm.stl",
+      "sha256": "a6cc7f782c101e6828d07c9236274d552ba3bebfb7603cdb04f04354b4b6b9e0",
+      "size_bytes": 57784
+    },
+    {
+      "path": "fabrication/STL/19-Roof-peg_rev-A_mm.stl",
+      "sha256": "b039833bf4454b26d3ec0dea560be52404b8fd6a4c41384f02c657ecf8702875",
+      "size_bytes": 20884
+    },
+    {
+      "path": "fabrication/STL/20-Front-left_rev-A_mm.stl",
+      "sha256": "c5d08eae53f9b86ff7b9a83bbf47751d91435c32c442d94b64cafa50f4f93bb5",
+      "size_bytes": 187484
+    },
+    {
+      "path": "fabrication/STL/21-Front-right_rev-A_mm.stl",
+      "sha256": "c97dada5c55178ad1c5b27c76d81d630243d4df4f2be701580730d0f33bb99f5",
+      "size_bytes": 196884
+    },
+    {
+      "path": "fabrication/STL/22-Rear-left_rev-A_mm.stl",
+      "sha256": "1ad9bdbc7c4f4679a7b0290cfa1bd639a978b76ad2729ea6135287a9c7d461a3",
+      "size_bytes": 158084
+    },
+    {
+      "path": "fabrication/STL/23-Rear-right_rev-A_mm.stl",
+      "sha256": "c53aab971da6c280aa7d5634b7d54f209a29659dcba8318523f24b29b35b8627",
+      "size_bytes": 172484
+    },
+    {
+      "path": "fabrication/STL/24-Bridge-key_rev-A_mm.stl",
+      "sha256": "8b39edd9837eec56fa0117a7fb8f5238a621739bc14de0f4d145fff9b36f3f9b",
+      "size_bytes": 684
+    },
+    {
+      "path": "fabrication/STL/25-Roundel-wall_rev-A_mm.stl",
+      "sha256": "8595c4f07e8dc66b2432b0c27cf23fd55afa56b080a31841183a05f1c58c16bb",
+      "size_bytes": 552284
+    },
+    {
+      "path": "fabrication/STL/26-Portal-trim_rev-A_mm.stl",
+      "sha256": "ece8bb78ad8cfb626406fa0dcaa0116b9d445550c384fd77c211e60c488ade78",
+      "size_bytes": 3084
+    },
+    {
+      "path": "fabrication/STL/30-Plinth_rev-A_mm.stl",
+      "sha256": "647ddd07012d9aa2be23600da8b97985e2aecf905ad9ebcfc8d08fac7b060b90",
+      "size_bytes": 135084
+    },
+    {
+      "path": "fabrication/STL/31-Eccentric_rev-A_mm.stl",
+      "sha256": "37667776633386e6af552c7cb73eee685a394e7bb0f4a62dca50bd9a9830e61d",
+      "size_bytes": 42084
+    },
+    {
+      "path": "fabrication/STL/32-Handwheel_rev-A_mm.stl",
+      "sha256": "a8b5aef1df3bd9173b0b2efe79bdb60504167ac224e90f4c0a11e91127a0787c",
+      "size_bytes": 191084
+    },
+    {
+      "path": "fabrication/STL/33-Retainer_rev-A_mm.stl",
+      "sha256": "27cf0b880fbb146f6d9f6c428a98c5a8429b18d10edf9f23f93023e72570e75e",
+      "size_bytes": 42084
+    },
+    {
+      "path": "fabrication/STL/34-Console_rev-A_mm.stl",
+      "sha256": "9e00f4ccc397a2c246aff08005d02358d003181b79a0907eda201aa8fa183319",
+      "size_bytes": 188084
+    },
+    {
+      "path": "fabrication/STL/35-Time-rotor_rev-A_mm.stl",
+      "sha256": "64cc7f5c75f69fac82dd3dd69de243dda439b86eeb700dd860e521754281a2fb",
+      "size_bytes": 41884
+    },
+    {
+      "path": "fabrication/STL/36-Crown_rev-A_mm.stl",
+      "sha256": "4f7f16352002ead0f2a9b44d0c5fd02e03bfbbb445ded09b3943c210fdaad092",
+      "size_bytes": 104884
+    },
+    {
+      "path": "fabrication/STL/40-Faders_rev-A_mm.stl",
+      "sha256": "ea41d84c2c82745453bfc884961da09c73d80d15b641ebcf31d9e8edbe81e582",
+      "size_bytes": 180684
+    },
+    {
+      "path": "fabrication/STL/41-Scanner_rev-A_mm.stl",
+      "sha256": "e77934f743691b7992944c73c3aaf445809f64f8c188cd253c95cc267adff083",
+      "size_bytes": 9484
+    },
+    {
+      "path": "fabrication/STL/42-Dials_rev-A_mm.stl",
+      "sha256": "38f6cea862e0be3c1cd1a46e80c1ad0aa489ab26cc141cb628fe4103b74cf986",
+      "size_bytes": 195284
+    },
+    {
+      "path": "fabrication/STL/43-Lever_rev-A_mm.stl",
+      "sha256": "e0619fcc982a4f7317f824399f2d10b50273a7f817d9af5d76980de55b7704c2",
+      "size_bytes": 49884
+    },
+    {
+      "path": "fabrication/STL/44-Keyboard_rev-A_mm.stl",
+      "sha256": "27aaef1b2b71a4bfc1d487e813812840001f8e88df7ee8b4520922d60d7f1b6b",
+      "size_bytes": 18284
+    },
+    {
+      "path": "fabrication/STL/45-Trimmers_rev-A_mm.stl",
+      "sha256": "b60008c38b536400dd0fb9448979c40aeccb294d44f4bea241151488baca0abf",
+      "size_bytes": 336684
+    },
+    {
+      "path": "fabrication/STL/50-Motor-bracket_rev-A_mm.stl",
+      "sha256": "9163552092ceaeb48703bfe46735a5abb0eaa65960f3e773446269e2e15e91a6",
+      "size_bytes": 64684
+    },
+    {
+      "path": "fabrication/STL/51-Motor-coupler_rev-A_mm.stl",
+      "sha256": "daa99f950eff72e185cec49d4f57a438224b8d62da5346ea89779c19b58ba23e",
+      "size_bytes": 51684
+    },
+    {
+      "path": "fabrication/TARDIS-55A-Fit-Kit.3mf",
+      "sha256": "422fcab00e629b0dc2018faeb8886be6eb7c30b993af6921937436167e2a8515",
+      "size_bytes": 41221
+    },
+    {
+      "path": "firmware/Arduino-core-license.txt",
+      "sha256": "f3b3469d7b15d5c7ee61d7f88012b58357ca1279b6ac4ae6c29e9b4381286947",
+      "size_bytes": 1072
+    },
+    {
+      "path": "firmware/DEPENDENCIES.md",
+      "sha256": "df374c24c99da500f658ba25907d10e0343243c9e430359733f5840864927121",
+      "size_bytes": 1068
+    },
+    {
+      "path": "firmware/FlightLights/FlightLights.ino",
+      "sha256": "a20b984c7238cb74937e284ed10aa749f70f9348bdb21b4e1cbf84d7ee695ef1",
+      "size_bytes": 2101
+    },
+    {
+      "path": "firmware/README.md",
+      "sha256": "740ab7e285bed667422b33f1cf4c6c2f6fe0632f6fc6cdde3e390ec6290e56d6",
+      "size_bytes": 1920
+    },
+    {
+      "path": "firmware/VALIDATION.md",
+      "sha256": "5db61fb7d0b39f1bb48d5619ef168edf42dc0fb947e9a18e1d26eeb277a2dd24",
+      "size_bytes": 1301
+    },
+    {
+      "path": "firmware/firmware.json",
+      "sha256": "2e918526596175fb1d6e40f0e59be40347ddeb022e52b3cc4b0187c1e829b975",
+      "size_bytes": 2085
+    },
+    {
+      "path": "firmware/test/Arduino.h",
+      "sha256": "9c332370aae900e97f85ad63d47a2c59dc45beb4e88177ed8ac2586cac1b9489",
+      "size_bytes": 539
+    },
+    {
+      "path": "firmware/test/flight.cpp",
+      "sha256": "2062b22ef5564c9398a395f3f30c4437ee14ee3894ba2b88a49317ae7ddff379",
+      "size_bytes": 1023
+    },
+    {
+      "path": "firmware/validation/FlightLights.ino.bin",
+      "sha256": "c6cad4478f8c3151f6bb4618961e8243f48f53a94f1e80c632b1938fc7546ec3",
+      "size_bytes": 42256
+    },
+    {
+      "path": "firmware/validation/build.txt",
+      "sha256": "679b311633a25a98f4af25866cdf1168cea321551276cc550b2bd81f7abd5ada",
+      "size_bytes": 678
+    },
+    {
+      "path": "firmware/validation/host.txt",
+      "sha256": "4d90f5811cdf551821fa8afcc048eebbf9444b9f461c980f53c00e3856deec03",
+      "size_bytes": 142
+    },
+    {
+      "path": "firmware/wiring.csv",
+      "sha256": "eba59ec6a1cad5b255fb0bf779eb28ec99dda5b367a2454133c1b46573213349",
+      "size_bytes": 863
+    },
+    {
+      "path": "hardware.csv",
+      "sha256": "f9f5c3c60e98034081006c068c81afcf7f71d6a987d1e627a307e4f39a161b12",
+      "size_bytes": 932
+    },
+    {
+      "path": "machine-rules.json",
+      "sha256": "77dad8de518266007765554cb9475396ffa0cfcf764df7c233fb8b7817fd9a4d",
+      "size_bytes": 1092
+    },
+    {
+      "path": "previews/box.png",
+      "sha256": "841f0a3a2ae8bf6be078ade18a3127502b8af311c285d20dadd7af2e3bda4d86",
+      "size_bytes": 1402942
+    },
+    {
+      "path": "previews/console.png",
+      "sha256": "2a8b4bf75c7e3b074defaded96158addb9b1cff29cc70a1893ebd48348aa0a08",
+      "size_bytes": 1537407
+    },
+    {
+      "path": "previews/doors.png",
+      "sha256": "34e9e066290bc676b22942a17334d08905fab20a3d36a99ac1078fa0cf3324f0",
+      "size_bytes": 1145456
+    },
+    {
+      "path": "previews/floor.png",
+      "sha256": "a7869bd47ba67fe21c650247e729b4a23908cb05f3f9d88884c02785773a4743",
+      "size_bytes": 1481836
+    },
+    {
+      "path": "previews/hero.png",
+      "sha256": "9668bb3cb18c45b204edce53a9381f7dc18d968a1521516e15a88659426e9df8",
+      "size_bytes": 3967102
+    },
+    {
+      "path": "previews/open.png",
+      "sha256": "404253061f5b87fe8bc10a481b3b3b5fb8daebc20b6cfd843a8c60a2cb6a1894",
+      "size_bytes": 2515585
+    },
+    {
+      "path": "previews/shell.png",
+      "sha256": "1f62a3be550486eaaac871199f6851cee0a278688580125ad8f0c56a25b48d73",
+      "size_bytes": 1315316
+    },
+    {
+      "path": "previews/works.png",
+      "sha256": "c27c8f23a30414f7924361855830701bf03635f83962ea9c7632f9ff59793dc0",
+      "size_bytes": 974650
+    },
+    {
+      "path": "print-list.csv",
+      "sha256": "07427ad41d3d2f433d057ba044a8ec991afad4675c77991540a38da325a38e9b",
+      "size_bytes": 2761
+    },
+    {
+      "path": "release.json",
+      "sha256": "1390b4b1b57edba4be018f688a4bd5b76eac35abf618620ba2f16d1cf95ab439",
+      "size_bytes": 3091
+    },
+    {
+      "path": "setup/Print-setup.md",
+      "sha256": "43a3ccc745c74d37269a59400387b17e9deb9eb3b96dfdf14ff8d538535d0fdb",
+      "size_bytes": 3610
+    },
+    {
+      "path": "setup/machine_setup.json",
+      "sha256": "b1ce2c35b3852c1e22dd163e554db24d0410178b4eb16eb75d2261c474a5478d",
+      "size_bytes": 494
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "aa4573544457c899315738f55cafaabda05bc7a478e5fafcda0b216f97dbc2cc",
+      "size_bytes": 2386
+    },
+    {
+      "path": "source/cad_bundle.py",
+      "sha256": "42bfb6e5579bd5954f5a8a60288c48bd509b1182478bf7c7ae90cd93820e8844",
+      "size_bytes": 26344
+    },
+    {
+      "path": "source/check.py",
+      "sha256": "d9cd74bb1a03328b1303d87c9eda1c15758249b2fdeb3843a7f93b67abd46f0d",
+      "size_bytes": 9955
+    },
+    {
+      "path": "source/graphics.py",
+      "sha256": "75768d5b5abcabeb7e0b9078ad5242beb65e5b3b2233dd68ec78b4d98271cdf4",
+      "size_bytes": 6038
+    },
+    {
+      "path": "source/guide.py",
+      "sha256": "212985479ef21e709268fb89d917474939e1d00d2e66fac37e0c3efbeb03d828",
+      "size_bytes": 23195
+    },
+    {
+      "path": "source/model.py",
+      "sha256": "6396c587d02b5ee0c2897eda67814e52fb348004e846151dc8e78079b7f1ce18",
+      "size_bytes": 14067
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "a29e8171f7cc510effe2b27081726c0557fee719c86b66d78a00baa8d6b16952",
+      "size_bytes": 741
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "52968c8a62122a5f76c7a1ddc8f0862b64edb40366ad855ab50d5a71cd9dcfcf",
+      "size_bytes": 10118
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "db5132ebc935f9f7e05fad5aab911330b0f9622edd32e2c71abff28eecadb95f",
+      "size_bytes": 104
+    },
+    {
+      "path": "specification.json",
+      "sha256": "8f69dd9efb0482a8772d09d4a7730f3ff96c25ca7f92b761bfe53d7f1c3f4884",
+      "size_bytes": 38982
+    },
+    {
+      "path": "validation.json",
+      "sha256": "9b23138dc5f9ed83babc56cdaf26ab195cb9e7d8386c7828c3e0d69c2007821b",
+      "size_bytes": 16034
+    },
+    {
+      "path": "validation/00.json",
+      "sha256": "0f055e8ac7aaab8dfd741d755bb262ff3e6db6623a70019860f6bd4d7e2d9e2f",
+      "size_bytes": 4735
+    },
+    {
+      "path": "validation/01.json",
+      "sha256": "1dbcd1486f14cf4309d47c8a8e387a14d9af4b55958b024e3ca035d85d1fef00",
+      "size_bytes": 4680
+    },
+    {
+      "path": "validation/02.json",
+      "sha256": "bd37c90b286e1f5bd217c32f72d24f687f523995cc500ec36b11220e8af803f6",
+      "size_bytes": 4732
+    },
+    {
+      "path": "validation/10.json",
+      "sha256": "7450ad61b3d004ea6a27f4358ee14d778450083deb719cd84ca968b9b1768d8c",
+      "size_bytes": 4766
+    },
+    {
+      "path": "validation/11.json",
+      "sha256": "2478896d15c4f06bc9bdf6e39dabc8559f9bc65cf3ad1b4606967f65a7a3feb1",
+      "size_bytes": 4863
+    },
+    {
+      "path": "validation/12.json",
+      "sha256": "6c405ae5590c9468655ca45acfcfaf5ae3c8b5fa0531d72795e10247af2c363a",
+      "size_bytes": 4724
+    },
+    {
+      "path": "validation/13.json",
+      "sha256": "13cdfc20c25a3a1af384c7506a5a44781a1c8f9c02b44325ca58cc401be5355d",
+      "size_bytes": 4897
+    },
+    {
+      "path": "validation/14.json",
+      "sha256": "7cf2055a0f02a04f83e47673f939baabffbc8208fa9b5a83bc626e4c6d143b37",
+      "size_bytes": 4894
+    },
+    {
+      "path": "validation/15.json",
+      "sha256": "2791c957e3cf3f67aa9a49dab8f64d819b6d2551d15d1b9349747e0056c2e573",
+      "size_bytes": 4825
+    },
+    {
+      "path": "validation/16.json",
+      "sha256": "f620195820f66c29fdfd51ae11bb2b787c46d3821d920d1c9cd6bc7934c63940",
+      "size_bytes": 4708
+    },
+    {
+      "path": "validation/17.json",
+      "sha256": "32028fc37a449fcb53c20085f1952462dd7f46017bc27252acb43e8f84778967",
+      "size_bytes": 4698
+    },
+    {
+      "path": "validation/18.json",
+      "sha256": "88c1385eb494fbb19ca7ee2f575783411409ecbeef820efb96b81d55e2f73da5",
+      "size_bytes": 4737
+    },
+    {
+      "path": "validation/19.json",
+      "sha256": "e5751f73accfe2732581669d4d777410237f7d432b3249d7428032c724c37d95",
+      "size_bytes": 5079
+    },
+    {
+      "path": "validation/20.json",
+      "sha256": "54714646a6d2937216335241970ae70e3db48e0df7b773eea86c0432f0602706",
+      "size_bytes": 4830
+    },
+    {
+      "path": "validation/21.json",
+      "sha256": "cabb386b1ae73fe9f3521b6e8f9337c14e675de95acac445356f8d502d9ab912",
+      "size_bytes": 4836
+    },
+    {
+      "path": "validation/22.json",
+      "sha256": "00d0855bdf0cd68f2927d456c883ab164fc2a96fd00ad69bfd28179950bc65c8",
+      "size_bytes": 4826
+    },
+    {
+      "path": "validation/23.json",
+      "sha256": "13b98f5b17a4c8f9761d84d419afc19f310cf80fceb3cde418c3d4129868a5c6",
+      "size_bytes": 4828
+    },
+    {
+      "path": "validation/24.json",
+      "sha256": "6a5b1a1dcb22eda495a70b34dbab0bbf6cd0f8ce2d7cd97221a6b897cae63932",
+      "size_bytes": 5439
+    },
+    {
+      "path": "validation/25.json",
+      "sha256": "19e6a5c7e33ca5aa36a0ef182b9d59648b2eca148298c9ddbda855ef22aaa88c",
+      "size_bytes": 5095
+    },
+    {
+      "path": "validation/26.json",
+      "sha256": "7912f1285ee9417b1a65bde99a01718114416ab9b753d17f804dfba90f8cf49a",
+      "size_bytes": 4911
+    },
+    {
+      "path": "validation/30.json",
+      "sha256": "bf289b157ff6c4c574e40b12571c0c3e477ba7e1f7b6fc6ca3d3e2294ab00b0f",
+      "size_bytes": 4703
+    },
+    {
+      "path": "validation/31.json",
+      "sha256": "8d906d1e14f492842c0524ecbd6c419fd5c1484d31ef1bee9258821338c7cfee",
+      "size_bytes": 4750
+    },
+    {
+      "path": "validation/32.json",
+      "sha256": "248ba837ed5818d74eba60ca8a90c5461dea5920de402b48afc1582b686fae09",
+      "size_bytes": 4571
+    },
+    {
+      "path": "validation/33.json",
+      "sha256": "eb252b01b64d1017788506a789b920c48734cfb0e918a7fe825804bae874df34",
+      "size_bytes": 4796
+    },
+    {
+      "path": "validation/34.json",
+      "sha256": "931fd8645945eca118c5aa6c6b87eedb650d718d213b72e9b2c50bbf81cb379f",
+      "size_bytes": 4861
+    },
+    {
+      "path": "validation/35.json",
+      "sha256": "e0d7b055b7bf7ae0d292a5ea4e774e73716cc5ff453e8dbcc0b6561d0b517e8c",
+      "size_bytes": 4773
+    },
+    {
+      "path": "validation/36.json",
+      "sha256": "e3e1160d536076ec8344790e8fe4dbb38dc32c4602bc4b63a08e2fdfac6d3b3e",
+      "size_bytes": 4805
+    },
+    {
+      "path": "validation/40.json",
+      "sha256": "39241fb26bf2c2837a72b947a1f78ad8364ebac0c97e6ce40d35e64988f0c5df",
+      "size_bytes": 4706
+    },
+    {
+      "path": "validation/41.json",
+      "sha256": "b12847b697bf4e529fba277f3671accf77ef47be275ffbd2a45a0a8acca04910",
+      "size_bytes": 4643
+    },
+    {
+      "path": "validation/42.json",
+      "sha256": "14a4b92bb545b346ef609ea972a1cf722905d2fbe068de9d84b84e0068cfb908",
+      "size_bytes": 4713
+    },
+    {
+      "path": "validation/43.json",
+      "sha256": "72834dcd5b2064a57b0c0c493fe926e713bbc56f4e2206f71ddc25b2ab6f8a2d",
+      "size_bytes": 4708
+    },
+    {
+      "path": "validation/44.json",
+      "sha256": "7e35c3f773d4841ed06b50d45e24256fe949f3ba5469ab2569989fc4a839c720",
+      "size_bytes": 4680
+    },
+    {
+      "path": "validation/45.json",
+      "sha256": "4d1e353943d638e3e5e1db243c2b539eef67348769a4540451901bdd98077427",
+      "size_bytes": 4723
+    },
+    {
+      "path": "validation/50.json",
+      "sha256": "55c5833a2423460ec5d00bdd75b2feaefdc5e32dc19fdb4c2210911856cb6dca",
+      "size_bytes": 4480
+    },
+    {
+      "path": "validation/51.json",
+      "sha256": "78759fdd5a157cf895c502a12428ad30326c7c74f42e49d747ab641d50eea404",
+      "size_bytes": 4574
+    },
+    {
+      "path": "validation/motion.json",
+      "sha256": "44260f2a23e43b9e0170c59292d1b1ece5dee20482004222f002d89874181fc7",
+      "size_bytes": 1838
+    }
+  ],
+  "geometry_report": "validation.json",
+  "geometry_report_scope": "Nominal digital solids and meshes. See validation/ for individual comparisons. AABB filter plus solid intersection threshold 0.0001 mm3. Door at 5-degree and cam at 15-degree intervals.",
+  "geometry_report_unchecked": [
+    "Verify exact printer, nozzle, plate, process, filament, exclusions and sliced toolpaths.",
+    "Fit, wear, friction, adhesive retention, physical figure dimensions and drive torque require bench validation.",
+    "Verify each optional motor, shaft, bracket, cable route and driver board.",
+    "No continuous swept-volume proof or exhaustive local mesh deviation analysis. Wire dress, external controls, paint and actual clearances untested."
+  ],
+  "machine_setup": {
+    "build_plate": null,
+    "configuration_evidence": "Nominal planning only. No hardware connected.",
+    "filament": null,
+    "filament_profile": null,
+    "model": "H2S (reference only)",
+    "nozzle_diameter_mm": null,
+    "printer_profile": null,
+    "process_profile": null,
+    "proposal": {
+      "detail_layer_mm": 0.16,
+      "feed": "single color per job",
+      "infill_percent": 15,
+      "layer_height_mm": 0.2,
+      "material": "PLA",
+      "nozzle_mm": 0.4,
+      "walls": 3
+    },
+    "target": "bambulab"
+  },
+  "machine_setup_file": "setup/machine_setup.json",
+  "material": "PLA with optional translucent PLA for the lantern and rotor",
+  "model_source": "source/model.py",
+  "parameters_file": "source/parameters.json",
+  "part_id": "TARDIS-55",
+  "primary_artifact_kind": "model_3mf",
+  "primary_upload": "fabrication/TARDIS-55A-Fit-Kit.3mf",
+  "process": "3d_printing",
+  "release_notice": "Concept package; unresolved checks or assumptions may remain. No fabrication readiness is claimed.",
+  "revision": "A",
+  "schema_version": 2,
+  "status": "concept",
+  "supplier": "In-house",
+  "target": "bambulab",
+  "units": "mm",
+  "validation_scope": "Package structure, declared check evidence, and geometry-report file hashes. This tool does not independently validate engineering, CAD, drawings, supplier acceptance, slicing, toolpaths, or machine operation.",
+  "vendor_sources": [
+    {
+      "checked_date": "2026-12-14",
+      "evidence": "H2S nominal FDM volume 340 x 320 x 340 mm, 0.4 mm included nozzle, PLA supported. See pages 1 and 2.",
+      "url": "https://store.bblcdn.com/s7/default/3f91ec86de1a4ce28fe8fb660b95cd3e/h2s.pdf"
+    },
+    {
+      "checked_date": "2026-12-14",
+      "evidence": "Importer recognizes 3MF, STL and STEP formats.",
+      "url": "https://github.com/bambulab/BambuStudio/blob/master/src/slic3r/GUI/GUI_App.cpp"
+    }
+  ]
+}

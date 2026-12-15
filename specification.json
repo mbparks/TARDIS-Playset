@@ -1,0 +1,2246 @@
+{
+  "part_id": "TARDIS-55",
+  "revision": "A",
+  "units": "mm",
+  "target": "bambulab",
+  "process": "3d_printing",
+  "supplier": "In-house",
+  "material": "PLA with optional translucent PLA for the lantern and rotor",
+  "description": "Modular walk-through police box and console room for 5.5-inch Doctor Who figures",
+  "quantity": 1,
+  "original_input_inches": 5.5,
+  "normalized_height_mm": 139.7,
+  "intent": "Tabletop playset and mechanical model",
+  "requirements": [
+    "TARDIS playset comparable to previous freezing chamber",
+    "5.5-inch Doctor Who figures"
+  ],
+  "assumptions": [
+    "Design for upright 5.5-inch figures, nominal 139.7 mm. No specific figure measured.",
+    "Mix of police-box and roundel motifs with an original freestanding console.",
+    "H2S envelope used for planning with a nominal 0.4 mm nozzle. No physical setup confirmed.",
+    "Indoor tabletop fan model with supervised operation."
+  ],
+  "critical_unknowns": [
+    "Verify exact printer, nozzle, plate, process, filament, exclusions and sliced toolpaths.",
+    "Fit, wear, friction, adhesive retention, physical figure dimensions and drive torque require bench validation.",
+    "Verify each optional motor, shaft, bracket, cable route and driver board."
+  ],
+  "axes": "Origin at 4-tile joint on bottom. +X right, +Y rear, +Z up. Each print has separate local coordinates.",
+  "dimensions_mm": [
+    469.3333,
+    463.4667,
+    249.7733
+  ],
+  "features": {
+    "room": {
+      "floor_mm": [
+        469.3333,
+        340.2667,
+        11.7333
+      ],
+      "wall_pockets": 10,
+      "wall_tab_xy_mm": [
+        23.4667,
+        5.8667
+      ],
+      "wall_tab_depth_mm": 7.3333,
+      "mortise_clearance_per_side_mm": 0.35
+    },
+    "box": {
+      "center_xy_mm": [
+        -137.86667,
+        231.73333
+      ],
+      "hinge_pins_mm": [
+        3,
+        197
+      ],
+      "pin_centers_local_xy_mm": [
+        [
+          -42.68,
+          -47.6667
+        ],
+        [
+          42.68,
+          -47.6667
+        ]
+      ],
+      "hinge_bore_mm": 3.5,
+      "base_bore_depth_mm": 7.33333,
+      "passage_mm": [
+        72.45333,
+        173.06667
+      ]
+    },
+    "console": {
+      "rotor_axis_xy_mm": [
+        49.86667,
+        -14.66667
+      ],
+      "axle_z_above_deck_mm": 29.33333,
+      "axle_length_mm": 100,
+      "axle_diameter_mm": 6,
+      "bearing_mm": 6.6,
+      "cam_eccentricity_mm": 8.8,
+      "cam_radius_mm": 16.1333,
+      "cam_bore_mm": 6.2,
+      "rotor_external_mm": 32.26667,
+      "guide_internal_mm": 33.26667,
+      "travel_mm": 17.6
+    },
+    "motor": {
+      "bracket_face_y_relative_to_plinth_mm": 62.5,
+      "mount_pair_mm": 35,
+      "clearance_mm": 3.6,
+      "shaft_flat_design_mm": 3,
+      "shaft_major_design_mm": 5
+    }
+  },
+  "parts": [
+    {
+      "id": "00",
+      "name": "Test-block",
+      "color": "ivory",
+      "placements": [],
+      "rx": 0,
+      "group": "Fit",
+      "quantity": 1,
+      "print_mm": [
+        111.4667,
+        49.8667,
+        11.7333
+      ],
+      "local_box_mm": [
+        -55.73333,
+        -24.93333,
+        0.0,
+        55.73333,
+        24.93333,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 52054.2003,
+      "step": "cad/parts/00-Test-block_rev-A_mm.step",
+      "stl": "fabrication/STL/00-Test-block_rev-A_mm.stl"
+    },
+    {
+      "id": "01",
+      "name": "Test-tabs",
+      "color": "bronze",
+      "placements": [],
+      "rx": 0,
+      "group": "Fit",
+      "quantity": 1,
+      "print_mm": [
+        32.2667,
+        35.2,
+        11.7333
+      ],
+      "local_box_mm": [
+        -16.13333,
+        -17.6,
+        0.0,
+        16.13333,
+        17.6,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 6461.3641,
+      "step": "cad/parts/01-Test-tabs_rev-A_mm.step",
+      "stl": "fabrication/STL/01-Test-tabs_rev-A_mm.stl"
+    },
+    {
+      "id": "02",
+      "name": "Test-rotor",
+      "color": "aqua",
+      "placements": [],
+      "rx": 0,
+      "group": "Fit",
+      "quantity": 1,
+      "print_mm": [
+        32.2667,
+        32.2667,
+        14.6667
+      ],
+      "local_box_mm": [
+        -16.13333,
+        -16.13333,
+        0.0,
+        16.13333,
+        16.13333,
+        14.66667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 3235.149,
+      "step": "cad/parts/02-Test-rotor_rev-A_mm.step",
+      "stl": "fabrication/STL/02-Test-rotor_rev-A_mm.stl"
+    },
+    {
+      "id": "10",
+      "name": "Threshold",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          0.0
+        ]
+      ],
+      "rx": 0,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        123.2,
+        123.2,
+        11.7333
+      ],
+      "local_box_mm": [
+        -61.6,
+        -61.6,
+        0.0,
+        61.6,
+        61.6,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 170711.3212,
+      "step": "cad/parts/10-Threshold_rev-A_mm.step",
+      "stl": "fabrication/STL/10-Threshold_rev-A_mm.stl"
+    },
+    {
+      "id": "11",
+      "name": "Side",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          90,
+          -137.866666667,
+          231.733333333,
+          11.733333333
+        ],
+        [
+          0,
+          -90,
+          -137.866666667,
+          231.733333333,
+          11.733333333
+        ]
+      ],
+      "rx": -90,
+      "group": "Box",
+      "quantity": 2,
+      "print_mm": [
+        112.9333,
+        184.8,
+        10.2667
+      ],
+      "local_box_mm": [
+        -56.46667,
+        -58.66667,
+        -5.86667,
+        56.46667,
+        -48.4,
+        178.93333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          -48.4
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          86.533333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 99428.3107,
+      "step": "cad/parts/11-Side_rev-A_mm.step",
+      "stl": "fabrication/STL/11-Side_rev-A_mm.stl"
+    },
+    {
+      "id": "12",
+      "name": "Rear-panel",
+      "color": "blue",
+      "placements": [],
+      "rx": 90,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        95.3333,
+        184.8,
+        8.8
+      ],
+      "local_box_mm": [
+        -47.66667,
+        44.0,
+        -5.86667,
+        47.66667,
+        52.8,
+        178.93333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          44.0
+        ],
+        [
+          -0.0,
+          -1.0,
+          0.0,
+          86.533333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 86290.9188,
+      "step": "cad/parts/12-Rear-panel_rev-A_mm.step",
+      "stl": "fabrication/STL/12-Rear-panel_rev-A_mm.stl"
+    },
+    {
+      "id": "13",
+      "name": "Phone-door",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          11.733333333
+        ]
+      ],
+      "rx": -90,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        45.6133,
+        171.8933,
+        10.12
+      ],
+      "local_box_mm": [
+        -46.34667,
+        -54.12,
+        0.58667,
+        -0.73333,
+        -44.0,
+        172.48
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -23.54
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          -44.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          86.533333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 41828.5229,
+      "step": "cad/parts/13-Phone-door_rev-A_mm.step",
+      "stl": "fabrication/STL/13-Phone-door_rev-A_mm.stl"
+    },
+    {
+      "id": "14",
+      "name": "Lock-door",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          11.733333333
+        ]
+      ],
+      "rx": -90,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        45.6133,
+        171.8933,
+        10.12
+      ],
+      "local_box_mm": [
+        0.73333,
+        -54.12,
+        0.58667,
+        46.34667,
+        -44.0,
+        172.48
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          23.54
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          -44.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          86.533333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 40238.8393,
+      "step": "cad/parts/14-Lock-door_rev-A_mm.step",
+      "stl": "fabrication/STL/14-Lock-door_rev-A_mm.stl"
+    },
+    {
+      "id": "15",
+      "name": "Sign-beam",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          184.8
+        ]
+      ],
+      "rx": 0,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        120.2667,
+        120.2667,
+        19.0667
+      ],
+      "local_box_mm": [
+        -60.13333,
+        -60.13333,
+        0.0,
+        60.13333,
+        60.13333,
+        19.06667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 121956.5136,
+      "step": "cad/parts/15-Sign-beam_rev-A_mm.step",
+      "stl": "fabrication/STL/15-Sign-beam_rev-A_mm.stl"
+    },
+    {
+      "id": "16",
+      "name": "Roof",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          203.866666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        115.8667,
+        115.8667,
+        22.0
+      ],
+      "local_box_mm": [
+        -57.93333,
+        -57.93333,
+        0.0,
+        57.93333,
+        57.93333,
+        22.0
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 167303.5445,
+      "step": "cad/parts/16-Roof_rev-A_mm.step",
+      "stl": "fabrication/STL/16-Roof_rev-A_mm.stl"
+    },
+    {
+      "id": "17",
+      "name": "Lantern",
+      "color": "glow",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          225.866666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        18.48,
+        18.48,
+        17.6
+      ],
+      "local_box_mm": [
+        -9.24,
+        -9.24,
+        0.0,
+        9.24,
+        9.24,
+        17.6
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 3824.6751,
+      "step": "cad/parts/17-Lantern_rev-A_mm.step",
+      "stl": "fabrication/STL/17-Lantern_rev-A_mm.stl"
+    },
+    {
+      "id": "18",
+      "name": "Finial",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -137.866666667,
+          231.733333333,
+          243.466666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Box",
+      "quantity": 1,
+      "print_mm": [
+        21.12,
+        21.12,
+        6.3067
+      ],
+      "local_box_mm": [
+        -10.56,
+        -10.56,
+        0.0,
+        10.56,
+        10.56,
+        6.30667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 1452.1696,
+      "step": "cad/parts/18-Finial_rev-A_mm.step",
+      "stl": "fabrication/STL/18-Finial_rev-A_mm.stl"
+    },
+    {
+      "id": "19",
+      "name": "Roof-peg",
+      "color": "blue",
+      "placements": [
+        [
+          0,
+          0,
+          -190.666666667,
+          178.933333333,
+          198.733333333
+        ],
+        [
+          0,
+          0,
+          -190.666666667,
+          284.533333333,
+          198.733333333
+        ],
+        [
+          0,
+          0,
+          -85.066666667,
+          178.933333333,
+          198.733333333
+        ],
+        [
+          0,
+          0,
+          -85.066666667,
+          284.533333333,
+          198.733333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Box",
+      "quantity": 4,
+      "print_mm": [
+        4.1067,
+        4.1067,
+        8.2133
+      ],
+      "local_box_mm": [
+        -2.05333,
+        -2.05333,
+        0.0,
+        2.05333,
+        2.05333,
+        8.21333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 108.7898,
+      "step": "cad/parts/19-Roof-peg_rev-A_mm.step",
+      "stl": "fabrication/STL/19-Roof-peg_rev-A_mm.stl"
+    },
+    {
+      "id": "20",
+      "name": "Front-left",
+      "color": "floor",
+      "placements": [
+        [
+          0,
+          0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rx": 0,
+      "group": "Room",
+      "quantity": 1,
+      "print_mm": [
+        234.6667,
+        170.1333,
+        11.7333
+      ],
+      "local_box_mm": [
+        -234.66667,
+        -170.13333,
+        0.0,
+        0.0,
+        0.0,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -117.333333333
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -85.066666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 460824.6767,
+      "step": "cad/parts/20-Front-left_rev-A_mm.step",
+      "stl": "fabrication/STL/20-Front-left_rev-A_mm.stl"
+    },
+    {
+      "id": "21",
+      "name": "Front-right",
+      "color": "floor",
+      "placements": [
+        [
+          0,
+          0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rx": 0,
+      "group": "Room",
+      "quantity": 1,
+      "print_mm": [
+        234.6667,
+        170.1333,
+        11.7333
+      ],
+      "local_box_mm": [
+        -0.0,
+        -170.13333,
+        0.0,
+        234.66667,
+        0.0,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          117.333333333
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -85.066666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 458753.7068,
+      "step": "cad/parts/21-Front-right_rev-A_mm.step",
+      "stl": "fabrication/STL/21-Front-right_rev-A_mm.stl"
+    },
+    {
+      "id": "22",
+      "name": "Rear-left",
+      "color": "floor",
+      "placements": [
+        [
+          0,
+          0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rx": 0,
+      "group": "Room",
+      "quantity": 1,
+      "print_mm": [
+        234.6667,
+        170.1333,
+        11.7333
+      ],
+      "local_box_mm": [
+        -234.66667,
+        -0.0,
+        0.0,
+        0.0,
+        170.13333,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -117.333333333
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          85.066666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 456821.9195,
+      "step": "cad/parts/22-Rear-left_rev-A_mm.step",
+      "stl": "fabrication/STL/22-Rear-left_rev-A_mm.stl"
+    },
+    {
+      "id": "23",
+      "name": "Rear-right",
+      "color": "floor",
+      "placements": [
+        [
+          0,
+          0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rx": 0,
+      "group": "Room",
+      "quantity": 1,
+      "print_mm": [
+        234.6667,
+        170.1333,
+        11.7333
+      ],
+      "local_box_mm": [
+        -0.0,
+        -0.0,
+        0.0,
+        234.66667,
+        170.13333,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          117.333333333
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          85.066666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 456053.4357,
+      "step": "cad/parts/23-Rear-right_rev-A_mm.step",
+      "stl": "fabrication/STL/23-Rear-right_rev-A_mm.stl"
+    },
+    {
+      "id": "24",
+      "name": "Bridge-key",
+      "color": "brass",
+      "placements": [
+        [
+          0,
+          90,
+          0.0,
+          -129.066666667,
+          5.646666667
+        ],
+        [
+          0,
+          90,
+          0.0,
+          -44.0,
+          5.646666667
+        ],
+        [
+          0,
+          90,
+          0.0,
+          52.8,
+          5.646666667
+        ],
+        [
+          0,
+          90,
+          0.0,
+          126.133333333,
+          5.646666667
+        ],
+        [
+          0,
+          0,
+          -176.0,
+          0.0,
+          5.646666667
+        ],
+        [
+          0,
+          0,
+          -88.0,
+          0.0,
+          5.646666667
+        ],
+        [
+          0,
+          0,
+          88.0,
+          0.0,
+          5.646666667
+        ],
+        [
+          0,
+          0,
+          176.0,
+          0.0,
+          5.646666667
+        ],
+        [
+          0,
+          0,
+          -167.2,
+          170.133333333,
+          5.646666667
+        ],
+        [
+          0,
+          0,
+          -108.533333333,
+          170.133333333,
+          5.646666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Room",
+      "quantity": 10,
+      "print_mm": [
+        14.6667,
+        17.6,
+        5.8667
+      ],
+      "local_box_mm": [
+        -7.33333,
+        -8.8,
+        0.0,
+        7.33333,
+        8.8,
+        5.86667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 1514.3822,
+      "step": "cad/parts/24-Bridge-key_rev-A_mm.step",
+      "stl": "fabrication/STL/24-Bridge-key_rev-A_mm.stl"
+    },
+    {
+      "id": "25",
+      "name": "Roundel-wall",
+      "color": "ivory",
+      "placements": [
+        [
+          0,
+          0,
+          11.733333333,
+          161.333333333,
+          11.733333333
+        ],
+        [
+          0,
+          0,
+          152.533333333,
+          161.333333333,
+          11.733333333
+        ],
+        [
+          0,
+          90,
+          -225.866666667,
+          82.133333333,
+          11.733333333
+        ],
+        [
+          0,
+          -90,
+          225.866666667,
+          82.133333333,
+          11.733333333
+        ],
+        [
+          0,
+          -90,
+          225.866666667,
+          -58.666666667,
+          11.733333333
+        ]
+      ],
+      "rx": -90,
+      "group": "Room",
+      "quantity": 5,
+      "print_mm": [
+        139.92,
+        206.8,
+        11.44
+      ],
+      "local_box_mm": [
+        -69.96,
+        -7.77333,
+        -7.33333,
+        69.96,
+        3.66667,
+        199.46667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          3.666666667
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          96.066666667
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 216606.7136,
+      "step": "cad/parts/25-Roundel-wall_rev-A_mm.step",
+      "stl": "fabrication/STL/25-Roundel-wall_rev-A_mm.stl"
+    },
+    {
+      "id": "26",
+      "name": "Portal-trim",
+      "color": "bronze",
+      "placements": [
+        [
+          0,
+          0,
+          -208.266666667,
+          158.4,
+          11.733333333
+        ],
+        [
+          0,
+          0,
+          -67.466666667,
+          158.4,
+          11.733333333
+        ]
+      ],
+      "rx": -90,
+      "group": "Room",
+      "quantity": 2,
+      "print_mm": [
+        17.6,
+        208.2667,
+        20.5333
+      ],
+      "local_box_mm": [
+        -8.8,
+        -13.2,
+        0.0,
+        8.8,
+        7.33333,
+        208.26667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          7.333333333
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          104.133333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 64209.8062,
+      "step": "cad/parts/26-Portal-trim_rev-A_mm.step",
+      "stl": "fabrication/STL/26-Portal-trim_rev-A_mm.stl"
+    },
+    {
+      "id": "30",
+      "name": "Plinth",
+      "color": "bronze",
+      "placements": [
+        [
+          0,
+          0,
+          49.866666667,
+          -14.666666667,
+          11.733333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        89.4667,
+        82.1333,
+        66.0
+      ],
+      "local_box_mm": [
+        -44.73333,
+        -41.06667,
+        0.0,
+        44.73333,
+        41.06667,
+        66.0
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 132506.3546,
+      "step": "cad/parts/30-Plinth_rev-A_mm.step",
+      "stl": "fabrication/STL/30-Plinth_rev-A_mm.stl"
+    },
+    {
+      "id": "31",
+      "name": "Eccentric",
+      "color": "brass",
+      "placements": [
+        [
+          -90,
+          0,
+          49.866666667,
+          -21.266666667,
+          49.866666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        32.2667,
+        32.2667,
+        13.2
+      ],
+      "local_box_mm": [
+        -16.13333,
+        -16.13333,
+        0.0,
+        16.13333,
+        16.13333,
+        13.2
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 10395.2243,
+      "step": "cad/parts/31-Eccentric_rev-A_mm.step",
+      "stl": "fabrication/STL/31-Eccentric_rev-A_mm.stl"
+    },
+    {
+      "id": "32",
+      "name": "Handwheel",
+      "color": "brass",
+      "placements": [
+        [
+          90,
+          0,
+          49.866666667,
+          -57.2,
+          41.066666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        44.0,
+        44.0,
+        18.3333
+      ],
+      "local_box_mm": [
+        -22.0,
+        -22.0,
+        0.0,
+        22.0,
+        22.0,
+        18.33333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 10313.5888,
+      "step": "cad/parts/32-Handwheel_rev-A_mm.step",
+      "stl": "fabrication/STL/32-Handwheel_rev-A_mm.stl"
+    },
+    {
+      "id": "33",
+      "name": "Retainer",
+      "color": "bronze",
+      "placements": [
+        [
+          -90,
+          0,
+          49.866666667,
+          27.426666667,
+          41.066666667
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        14.6667,
+        14.6667,
+        5.8667
+      ],
+      "local_box_mm": [
+        -7.33333,
+        -7.33333,
+        0.0,
+        7.33333,
+        7.33333,
+        5.86667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 814.042,
+      "step": "cad/parts/33-Retainer_rev-A_mm.step",
+      "stl": "fabrication/STL/33-Retainer_rev-A_mm.stl"
+    },
+    {
+      "id": "34",
+      "name": "Console",
+      "color": "bronze",
+      "placements": [
+        [
+          0,
+          0,
+          49.866666667,
+          -14.666666667,
+          73.333333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        164.2667,
+        142.2591,
+        29.3333
+      ],
+      "local_box_mm": [
+        -82.13333,
+        -71.12955,
+        -0.0,
+        82.13333,
+        71.12955,
+        29.33333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1e-07
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 234423.1629,
+      "step": "cad/parts/34-Console_rev-A_mm.step",
+      "stl": "fabrication/STL/34-Console_rev-A_mm.stl"
+    },
+    {
+      "id": "35",
+      "name": "Time-rotor",
+      "color": "aqua",
+      "placements": [
+        [
+          0,
+          0,
+          49.866666667,
+          -14.666666667,
+          66.0
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        32.2667,
+        32.2667,
+        114.4
+      ],
+      "local_box_mm": [
+        -16.13333,
+        -16.13333,
+        0.0,
+        16.13333,
+        16.13333,
+        114.4
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 28387.0052,
+      "step": "cad/parts/35-Time-rotor_rev-A_mm.step",
+      "stl": "fabrication/STL/35-Time-rotor_rev-A_mm.stl"
+    },
+    {
+      "id": "36",
+      "name": "Crown",
+      "color": "brass",
+      "placements": [
+        [
+          0,
+          0,
+          49.866666667,
+          -14.666666667,
+          180.4
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        37.5467,
+        37.5467,
+        15.5467
+      ],
+      "local_box_mm": [
+        -18.77333,
+        -18.77333,
+        0.0,
+        18.77333,
+        18.77333,
+        15.54667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 9877.7108,
+      "step": "cad/parts/36-Crown_rev-A_mm.step",
+      "stl": "fabrication/STL/36-Crown_rev-A_mm.stl"
+    },
+    {
+      "id": "40",
+      "name": "Faders",
+      "color": "teal",
+      "placements": [
+        [
+          0,
+          0,
+          49.866666667,
+          -14.666666667,
+          86.533333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        71.8667,
+        35.2,
+        7.3333
+      ],
+      "local_box_mm": [
+        -35.93333,
+        -67.46667,
+        0.0,
+        35.93333,
+        -32.26667,
+        7.33333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -49.866666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 6588.9524,
+      "step": "cad/parts/40-Faders_rev-A_mm.step",
+      "stl": "fabrication/STL/40-Faders_rev-A_mm.stl"
+    },
+    {
+      "id": "41",
+      "name": "Scanner",
+      "color": "teal",
+      "placements": [
+        [
+          0,
+          60,
+          49.866666667,
+          -14.666666667,
+          86.533333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        71.8667,
+        35.2,
+        8.8
+      ],
+      "local_box_mm": [
+        -35.93333,
+        -67.46667,
+        0.0,
+        35.93333,
+        -32.26667,
+        8.8
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -49.866666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 8631.9787,
+      "step": "cad/parts/41-Scanner_rev-A_mm.step",
+      "stl": "fabrication/STL/41-Scanner_rev-A_mm.stl"
+    },
+    {
+      "id": "42",
+      "name": "Dials",
+      "color": "teal",
+      "placements": [
+        [
+          0,
+          120,
+          49.866666667,
+          -14.666666667,
+          86.533333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        71.8667,
+        35.2,
+        11.7333
+      ],
+      "local_box_mm": [
+        -35.93333,
+        -67.46667,
+        0.0,
+        35.93333,
+        -32.26667,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -49.866666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 9072.1982,
+      "step": "cad/parts/42-Dials_rev-A_mm.step",
+      "stl": "fabrication/STL/42-Dials_rev-A_mm.stl"
+    },
+    {
+      "id": "43",
+      "name": "Lever",
+      "color": "teal",
+      "placements": [
+        [
+          0,
+          180,
+          49.866666667,
+          -14.666666667,
+          86.533333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        71.8667,
+        35.2,
+        11.7333
+      ],
+      "local_box_mm": [
+        -35.93333,
+        -67.46667,
+        0.0,
+        35.93333,
+        -32.26667,
+        11.73333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -49.866666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 7716.1613,
+      "step": "cad/parts/43-Lever_rev-A_mm.step",
+      "stl": "fabrication/STL/43-Lever_rev-A_mm.stl"
+    },
+    {
+      "id": "44",
+      "name": "Keyboard",
+      "color": "teal",
+      "placements": [
+        [
+          0,
+          240,
+          49.866666667,
+          -14.666666667,
+          86.533333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        71.8667,
+        35.2,
+        8.8
+      ],
+      "local_box_mm": [
+        -35.93333,
+        -67.46667,
+        0.0,
+        35.93333,
+        -32.26667,
+        8.8
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -49.866666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 7653.9401,
+      "step": "cad/parts/44-Keyboard_rev-A_mm.step",
+      "stl": "fabrication/STL/44-Keyboard_rev-A_mm.stl"
+    },
+    {
+      "id": "45",
+      "name": "Trimmers",
+      "color": "teal",
+      "placements": [
+        [
+          0,
+          300,
+          49.866666667,
+          -14.666666667,
+          86.533333333
+        ]
+      ],
+      "rx": 0,
+      "group": "Console",
+      "quantity": 1,
+      "print_mm": [
+        71.8667,
+        35.2,
+        10.2667
+      ],
+      "local_box_mm": [
+        -35.93333,
+        -67.46667,
+        0.0,
+        35.93333,
+        -32.26667,
+        10.26667
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -49.866666667
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 7764.179,
+      "step": "cad/parts/45-Trimmers_rev-A_mm.step",
+      "stl": "fabrication/STL/45-Trimmers_rev-A_mm.stl"
+    },
+    {
+      "id": "50",
+      "name": "Motor-bracket",
+      "color": "bronze",
+      "placements": [],
+      "rx": 0,
+      "group": "Motor",
+      "quantity": 1,
+      "print_mm": [
+        49.0,
+        28.0,
+        44.3333
+      ],
+      "local_box_mm": [
+        -24.5,
+        59.0,
+        0.0,
+        24.5,
+        87.0,
+        44.33333
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          73.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 11254.6981,
+      "step": "cad/parts/50-Motor-bracket_rev-A_mm.step",
+      "stl": "fabrication/STL/50-Motor-bracket_rev-A_mm.stl"
+    },
+    {
+      "id": "51",
+      "name": "Motor-coupler",
+      "color": "brass",
+      "placements": [],
+      "rx": 0,
+      "group": "Motor",
+      "quantity": 1,
+      "print_mm": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "local_box_mm": [
+        -7.0,
+        -7.0,
+        0.0,
+        7.0,
+        7.0,
+        14.0
+      ],
+      "print_to_local": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "volume": 1811.235,
+      "step": "cad/parts/51-Motor-coupler_rev-A_mm.step",
+      "stl": "fabrication/STL/51-Motor-coupler_rev-A_mm.stl"
+    }
+  ],
+  "inspection": "Seat tabs and check for free door motion, full travel, gravity return, cam clearance and no binding. No general manufacturing tolerance assigned."
+}

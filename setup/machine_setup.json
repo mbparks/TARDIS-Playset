@@ -1,0 +1,20 @@
+{
+  "target": "bambulab",
+  "model": "H2S (reference only)",
+  "nozzle_diameter_mm": null,
+  "build_plate": null,
+  "filament": null,
+  "printer_profile": null,
+  "process_profile": null,
+  "filament_profile": null,
+  "configuration_evidence": "Nominal planning only. No hardware connected.",
+  "proposal": {
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.2,
+    "detail_layer_mm": 0.16,
+    "infill_percent": 15,
+    "walls": 3,
+    "material": "PLA",
+    "feed": "single color per job"
+  }
+}
